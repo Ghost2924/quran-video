@@ -1,0 +1,71 @@
+{
+ "surah": 91,
+ "edition": "en.sahih",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/surah/91/editions/quran-uthmani,en.sahih",
+  "fetchedAt": "2026-10-20T06:39:38.235Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "By the sun and its brightness"
+  },
+  {
+   "ayah": 2,
+   "text": "And [by] the moon when it follows it"
+  },
+  {
+   "ayah": 3,
+   "text": "And [by] the day when it displays it"
+  },
+  {
+   "ayah": 4,
+   "text": "And [by] the night when it covers it"
+  },
+  {
+   "ayah": 5,
+   "text": "And [by] the sky and He who constructed it"
+  },
+  {
+   "ayah": 6,
+   "text": "And [by] the earth and He who spread it"
+  },
+  {
+   "ayah": 7,
+   "text": "And [by] the soul and He who proportioned it"
+  },
+  {
+   "ayah": 8,
+   "text": "And inspired it [with discernment of] its wickedness and its righteousness,"
+  },
+  {
+   "ayah": 9,
+   "text": "He has succeeded who purifies it,"
+  },
+  {
+   "ayah": 10,
+   "text": "And he has failed who instills it [with corruption]."
+  },
+  {
+   "ayah": 11,
+   "text": "Thamud denied [their prophet] by reason of their transgression,"
+  },
+  {
+   "ayah": 12,
+   "text": "When the most wretched of them was sent forth."
+  },
+  {
+   "ayah": 13,
+   "text": "And the messenger of Allah [Salih] said to them, \"[Do not harm] the she-camel of Allah or [prevent her from] her drink.\""
+  },
+  {
+   "ayah": 14,
+   "text": "But they denied him and hamstrung her. So their Lord brought down upon them destruction for their sin and made it equal [upon all of them]."
+  },
+  {
+   "ayah": 15,
+   "text": "And He does not fear the consequence thereof."
+  }
+ ]
+}

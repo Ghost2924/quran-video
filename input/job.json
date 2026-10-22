@@ -1,0 +1,12 @@
+{
+  "surah": 2,
+  "ayahStart": 89,
+  "ayahEnd": 92,
+  "audioStartsAtAyah": 89,
+  "includesIsti'adha": false,
+  "includesBasmala": false,
+  "translation": "en.sahih",
+  "formats": ["16:9", "9:16"],
+  "footageKeywords": ["waterfall forest", "rain jungle", "misty mountains", "ocean waves dark", "night sky stars"],
+  "theme": "default"
+}

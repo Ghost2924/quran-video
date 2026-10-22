@@ -1,0 +1,24 @@
+{
+ "surah": 108,
+ "edition": "quran-uthmani",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+  "fetchedAt": "2026-10-20T05:47:51.462Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ"
+  },
+  {
+   "ayah": 2,
+   "text": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ"
+  },
+  {
+   "ayah": 3,
+   "text": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ"
+  }
+ ],
+ "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+}

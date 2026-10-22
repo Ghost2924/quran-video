@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quran Video Studio</title>
+<style>
+  @font-face { font-family: "Open Sans"; src: url(/fonts/OpenSans-Regular.woff2) format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Open Sans"; src: url(/fonts/OpenSans-Bold.woff2) format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Hafs"; src: url(/fonts/UthmanicHafs.woff2) format("woff2"); }
+  @font-face { font-family: "Amiri Quran"; src: url(/fonts/AmiriQuran-Regular.woff2) format("woff2"); }
+  @font-palette-values --quran-mono { font-family: "Amiri Quran"; override-colors: 0 #e8e8e8, 1 #e8e8e8, 2 #e8e8e8, 3 #e8e8e8; }
+  :root {
+    --bg: #1d1d1d; --rail: #161616; --panel: #252525; --panel2: #2c2c2c; --field: #1a1a1a; --line: #383838;
+    --text: #e8e8e8; --muted: #9a9a9a; --dim: #6e6e6e;
+    --accent: #378ef0; --accent-h: #4b9cf5; --green: #2d9d78; --red: #e34850; --amber: #e68619;
+    --r: 6px;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 13px/1.45 "Open Sans", system-ui, sans-serif; display: flex; overflow: hidden; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  a { color: var(--accent-h); text-decoration: none; }
+  .hidden { display: none !important; }
+  .muted { color: var(--muted); }
+
+  /* ---- rail */
+  .rail { width: 64px; background: var(--rail); border-right: 1px solid #000; display: flex; flex-direction: column; align-items: center; padding: 12px 0; gap: 4px; flex-shrink: 0; }
+  .mark { width: 36px; height: 36px; border-radius: 8px; background: linear-gradient(135deg, #2b5a87, #378ef0); display: grid; place-items: center; font: 700 15px "Open Sans"; margin-bottom: 14px; letter-spacing: -.02em; }
+  .rail button { width: 48px; height: 48px; border: 0; background: none; border-radius: 8px; color: var(--muted); cursor: pointer; display: grid; place-items: center; gap: 2px; font-size: 10px; padding: 4px 0; }
+  .rail button svg { width: 20px; height: 20px; }
+  .rail button:hover { color: var(--text); background: #222; }
+  .rail button.on { color: #fff; background: #2a2a2a; box-shadow: inset 2px 0 0 var(--accent); }
+  .rail .spacer { flex: 1; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--dim); margin: 8px 0; }
+  .dot.ok { background: var(--green); } .dot.bad { background: var(--red); } .dot.warn { background: var(--amber); }
+
+  /* ---- generic */
+  .view { flex: 1; min-width: 0; height: 100%; overflow: auto; }
+  .topbar { height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 18px; border-bottom: 1px solid #111; background: var(--panel); flex-shrink: 0; }
+  .topbar h1 { font-size: 14px; font-weight: 700; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .btn { height: 32px; padding: 0 16px; border-radius: 16px; border: 0; background: var(--accent); color: #fff; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  .btn:hover { background: var(--accent-h); }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .btn.quiet { background: none; border: 1px solid #555; color: var(--text); font-weight: 400; }
+  .btn.quiet:hover { border-color: #777; background: #2e2e2e; }
+  .btn.sm { height: 26px; padding: 0 12px; font-size: 12px; }
+  .btn.danger:hover { border-color: var(--red); color: #ff8d92; }
+  label.f { display: block; font-size: 11px; color: var(--muted); margin: 0 0 5px; }
+  input[type=text], input[type=number], input[type=password], select, textarea {
+    width: 100%; height: 32px; background: var(--field); border: 1px solid #444; border-radius: 4px; padding: 0 10px; outline: none;
+  }
+  textarea { height: auto; padding: 6px 10px; resize: vertical; }
+  input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+  .check { display: flex; align-items: center; gap: 8px; cursor: pointer; margin: 6px 0; }
+  .check input { accent-color: var(--accent); }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: #333; color: var(--muted); text-transform: capitalize; white-space: nowrap; }
+  .badge.done { background: #1b3d33; color: #5ed1a7; } .badge.failed { background: #45201f; color: #ff8d92; }
+  .badge.running, .badge.queued { background: #1f3550; color: #8cc0ff; } .badge.review { background: #4a3214; color: #f5b45f; }
+  .progress { height: 3px; background: #333; border-radius: 2px; overflow: hidden; }
+  .progress div { height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 22px; width: min(480px, 92vw); }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  dialog h2 { margin: 0 0 12px; font-size: 16px; }
+
+  /* ---- new video */
+  .newwrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  .newwrap h2 { font-size: 22px; font-weight: 400; margin: 0 0 4px; }
+  .drop { margin-top: 22px; height: 220px; border: 2px dashed #4a4a4a; border-radius: 12px; display: grid; place-items: center; text-align: center; cursor: pointer; transition: .15s; background: #202020; }
+  .drop:hover, .drop.over { border-color: var(--accent); background: #1f2833; }
+  .drop.has { border-style: solid; border-color: var(--green); background: #1c2925; }
+  .drop .big { font-size: 15px; margin-top: 10px; }
+  .drop svg { width: 40px; height: 40px; color: var(--muted); }
+  .opts { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 22px; }
+  .pills { display: flex; gap: 6px; }
+  .pill { flex: 1; height: 32px; border-radius: 4px; border: 1px solid #444; background: var(--field); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; color: var(--muted); user-select: none; }
+  .pill input { display: none; }
+  .pill:has(input:checked) { border-color: var(--accent); color: #fff; background: #1f2f44; }
+  details.more { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.more summary { cursor: pointer; color: var(--muted); list-style: none; }
+  details.more summary::before { content: "▸ "; } details.more[open] summary::before { content: "▾ "; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+  .grid3 { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; }
+  .gobar { display: flex; align-items: center; gap: 14px; margin-top: 26px; }
+  .gobar .btn { height: 40px; padding: 0 28px; border-radius: 20px; font-size: 14px; }
+
+  /* ---- projects */
+  .projects { padding: 22px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+  .proj { background: var(--panel); border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid transparent; }
+  .proj:hover { border-color: var(--accent); }
+  .proj .th { aspect-ratio: 16/9; background: #111 center/cover no-repeat; display: grid; place-items: center; color: var(--dim); }
+  .proj .meta { padding: 10px 12px; display: grid; gap: 4px; }
+  .proj .meta b { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .proj .meta div { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 11px; }
+  .empty { padding: 60px; text-align: center; color: var(--muted); }
+
+  /* ---- editor (job) */
+  #view-job { display: flex; flex-direction: column; overflow: hidden; }
+  .stages { display: flex; gap: 3px; margin-left: auto; align-items: center; }
+  .stages span { width: 26px; height: 4px; border-radius: 2px; background: #3a3a3a; }
+  .stages span.done { background: var(--green); } .stages span.running { background: var(--accent); animation: pulse 1.1s infinite; }
+  .stagelabel { color: var(--muted); font-size: 12px; min-width: 120px; text-align: right; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  .work { flex: 1; display: grid; grid-template-columns: 1fr 320px; min-height: 0; }
+  .center { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+  .monitor { flex: 1.3; min-height: 220px; background: #0e0e0e; display: flex; flex-direction: column; border-right: 1px solid #111; }
+  .montabs { display: flex; gap: 2px; padding: 8px 12px 0; }
+  .montabs button { background: none; border: 0; color: var(--muted); padding: 6px 12px; border-radius: 4px 4px 0 0; cursor: pointer; }
+  .montabs button.on { color: #fff; background: #1d1d1d; }
+  .screen { flex: 1; display: grid; place-items: center; min-height: 0; padding: 10px; background: #1d1d1d; }
+  .screen video { max-width: 100%; max-height: 100%; background: #000; border-radius: 2px; box-shadow: 0 4px 30px rgba(0,0,0,.5); }
+  .screen .placeholder { color: var(--dim); text-align: center; }
+  .timeline { flex: 1; min-height: 160px; display: flex; flex-direction: column; border-top: 1px solid #111; border-right: 1px solid #111; background: var(--panel); }
+  .tlhead { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-bottom: 1px solid #1a1a1a; }
+  .tlhead b { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tlbody { flex: 1; overflow: auto; }
+  table.phr { width: 100%; border-collapse: collapse; }
+  table.phr td { padding: 6px 10px; border-bottom: 1px solid #2f2f2f; vertical-align: middle; }
+  table.phr tr { cursor: pointer; }
+  table.phr tr:hover td { background: #2a2a2a; }
+  table.phr tr.now td { background: #1f2f44; }
+  td.t { width: 120px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.ay { width: 54px; color: var(--muted); }
+  td.ar { font: 24px/1.9 "Hafs", serif; direction: rtl; text-align: right; width: 40%; }
+  td.ar.amiri { font-family: "Amiri Quran", serif; font-palette: --quran-mono; }
+  td.en { min-width: 240px; }
+  td.en textarea { height: 52px; min-height: 0; font-size: 12px; background: transparent; border-color: transparent; resize: none; overflow: auto; scrollbar-width: none; }
+  td.en textarea:hover { border-color: #444; } td.en textarea:focus { border-color: var(--accent); background: var(--field); }
+  .nudge { display: inline-flex; align-items: center; gap: 4px; }
+  .nudge button { width: 20px; height: 20px; border-radius: 3px; border: 1px solid #444; background: #2c2c2c; cursor: pointer; line-height: 1; padding: 0; }
+  .nudge button:hover { border-color: var(--accent); }
+
+  .inspector { background: var(--panel); overflow: auto; }
+  .sec { border-bottom: 1px solid #1a1a1a; padding: 14px 16px; }
+  .sec > h3 { margin: 0 0 10px; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 700; display: flex; align-items: center; justify-content: space-between; }
+  .passage { display: grid; grid-template-columns: 1fr 52px 52px 22px; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .passage input, .passage select { height: 28px; padding: 0 6px; }
+  .passage .x { background: none; border: 0; color: var(--dim); cursor: pointer; font-size: 16px; }
+  .passage .x:hover { color: var(--red); }
+  .bas { font-size: 11px; color: var(--muted); margin: -2px 0 8px; display: flex; gap: 6px; align-items: center; }
+  .note { font-size: 12px; color: var(--muted); margin: 0 0 10px; }
+  .err { background: #3a1d1e; border-left: 3px solid var(--red); padding: 8px 10px; border-radius: 3px; color: #ffb3b6; white-space: pre-wrap; font-size: 12px; }
+  .warn { background: #33281a; border-left: 3px solid var(--amber); padding: 6px 10px; border-radius: 3px; color: #f5cf9b; font-size: 12px; margin-bottom: 6px; }
+  .dl { display: flex; flex-direction: column; gap: 6px; }
+  .dl a { display: flex; justify-content: space-between; padding: 8px 10px; background: var(--panel2); border-radius: 4px; color: var(--text); }
+  .dl a:hover { background: #333; }
+  .dl a span { color: var(--muted); }
+  pre.log { margin: 0; background: #141414; border-radius: 4px; padding: 10px; max-height: 240px; overflow: auto; font-size: 11px; color: #a9a9a9; white-space: pre-wrap; }
+
+  /* ---- library */
+  .libwrap { max-width: 900px; margin: 0 auto; padding: 32px 24px; }
+  .libgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 18px; }
+  .clip { background: var(--panel); border-radius: 6px; overflow: hidden; }
+  .clip video { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #000; display: block; }
+  .clip div { padding: 8px 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; }
+  .clip div span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; margin: 6px 0 4px; }
+  .pick button { position: relative; padding: 0; border: 2px solid transparent; border-radius: 5px; overflow: hidden; background: #000; cursor: pointer; aspect-ratio: 9/16; }
+  .pick button video { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .55; }
+  .pick button.on { border-color: var(--accent); }
+  .pick button.on video { opacity: 1; }
+  .pick button b { position: absolute; top: 4px; right: 4px; min-width: 18px; height: 18px; border-radius: 9px; background: var(--accent); color: #fff; font-size: 11px; line-height: 18px; display: none; }
+  .pick button.on b { display: block; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip { font-size: 11px; padding: 3px 9px; border-radius: 10px; background: #333; }
+  .chip.ok { background: #1b3d33; color: #5ed1a7; } .chip.bad { background: #45201f; color: #ff8d92; } .chip.warn { background: #4a3214; color: #f5b45f; }
+  @media (max-width: 900px) { .work { grid-template-columns: 1fr; overflow: auto; } .opts, .grid2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<nav class="rail">
+  <div class="mark" title="Quran Video Studio">QV</div>
+  <button data-view="new" class="on" title="New video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>New</button>
+  <button data-view="projects" title="My videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Videos</button>
+  <button data-view="library" title="Footage library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg>Footage</button>
+  <div class="spacer"></div>
+  <button id="openSettings" title="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
+  <div class="dot" id="healthDot" title="Setup status"></div>
+</nav>
+
+<!-- NEW VIDEO -->
+<main class="view" id="view-new">
+  <div class="newwrap">
+    <h2>New video</h2>
+    <div class="muted">Drop a recitation. Surahs, ayahs and timing are found automatically.</div>
+    <div class="drop" id="audioDrop">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <div class="big" id="dropLabel">Drop audio here, or click to choose</div>
+      <div class="muted" id="dropSub">MP3 · WAV · M4A · FLAC</div></div>
+    </div>
+    <input type="file" id="audioFile" accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg,.opus" hidden>
+
+    <div class="opts">
+      <div>
+        <label class="f">Translation</label>
+        <select id="translation">
+          <option value="en.sahih">Saheeh International</option>
+          <option value="en.pickthall">Pickthall</option>
+          <option value="en.yusufali">Yusuf Ali</option>
+          <option value="en.hilali">Hilali &amp; Khan</option>
+          <option value="en.asad">Muhammad Asad</option>
+          <option value="en.arberry">Arberry</option>
+          <option value="en.shakir">Shakir</option>
+        </select>
+      </div>
+      <div>
+        <label class="f">Formats</label>
+        <div class="pills">
+          <label class="pill"><input type="checkbox" id="f169" checked>16:9</label>
+          <label class="pill"><input type="checkbox" id="f916">9:16</label>
+        </div>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>More options</summary>
+      <label class="check" style="margin-top:12px"><input type="checkbox" id="detect" checked> Detect surahs and ayahs automatically</label>
+      <div id="manual" class="hidden" style="margin:6px 0 4px 24px">
+        <div class="grid3">
+          <div><label class="f">Surah</label><select id="surah"></select></div>
+          <div><label class="f">From ayah</label><input type="number" id="ayahStart" min="1" value="1"></div>
+          <div><label class="f">To ayah</label><input type="number" id="ayahEnd" min="1" value="1"></div>
+        </div>
+        <label class="check"><input type="checkbox" id="istiadha"> Starts with isti'adha</label>
+        <label class="check"><input type="checkbox" id="basmala"> Starts with basmala</label>
+      </div>
+      <div class="grid2">
+        <div>
+          <label class="f">Arabic script</label>
+          <select id="arabicText">
+            <option value="qpc-hafs">Uthmani Hafs (King Fahd Complex)</option>
+            <option value="tanzil">Tanzil Uthmani (Amiri font)</option>
+          </select>
+        </div>
+        <div><label class="f">Theme</label><select id="theme"></select></div>
+        <div>
+          <label class="f">Logo (PNG)</label>
+          <label class="check"><input type="checkbox" id="useLogo" checked> Show a logo</label>
+          <div id="logoOpts">
+          <input type="file" id="logoFile" accept="image/png" style="height:auto;padding:5px">
+          <label class="check"><input type="checkbox" id="rememberLogo" checked> Remember for future videos</label>
+          <div class="muted" id="logoNote" style="font-size:11px"></div>
+          </div>
+        </div>
+        <div>
+          <label class="f">Background picture (optional)</label>
+          <input type="file" id="bgFile" accept="image/jpeg,image/png,image/webp,image/heic,.heic" style="height:auto;padding:5px">
+          <div class="muted" style="font-size:11px">One photo for the whole video, with a slow zoom. Leave empty to use video clips.</div>
+        </div>
+        <div>
+          <label class="f">Username watermark (optional)</label>
+          <input type="text" id="watermark" placeholder="@__mohammedamin__">
+          <div class="muted" style="font-size:11px">Small faint text on the video. Remembered for next time.</div>
+        </div>
+        <div>
+          <label class="f">Footage search words (if library is empty)</label>
+          <textarea id="keywords" rows="4">waterfall forest
+rain jungle
+misty mountains
+ocean waves dark
+night sky stars</textarea>
+        </div>
+      </div>
+      <div id="clipPick">
+        <label class="f">Video clips</label>
+        <div class="muted" style="font-size:11px" id="clipPickNote">Click clips to use only those, in that order. None picked = all clips, mixed.</div>
+        <div class="pick" id="clipGrid"></div>
+      </div>
+      <label class="check"><input type="checkbox" id="prores"> Also export ProRes (.mov)</label>
+      <p class="muted" style="font-size:11px">Saheeh International is copyrighted — get permission for paid client work, or pick Pickthall / Yusuf Ali.</p>
+    </details>
+
+    <div class="gobar">
+      <button class="btn" id="go">Create video</button>
+      <span class="muted" id="formMsg"></span>
+    </div>
+    <div class="progress hidden" id="upBar" style="margin-top:12px"><div></div></div>
+  </div>
+</main>
+
+<!-- PROJECTS -->
+<main class="view hidden" id="view-projects">
+  <div class="topbar"><h1>My videos</h1></div>
+  <div class="projects" id="projList"></div>
+</main>
+
+<!-- EDITOR -->
+<main class="view hidden" id="view-job">
+  <div class="topbar">
+    <button class="btn quiet sm" id="back">←</button>
+    <h1 id="jobTitle"></h1>
+    <span class="badge" id="jobState"></span>
+    <div class="stages" id="stages"></div>
+    <span class="stagelabel" id="stageLabel"></span>
+    <button class="btn quiet sm hidden" id="cancel">Cancel</button>
+    <button class="btn sm hidden" id="retry">Retry</button>
+  </div>
+  <div class="work">
+    <div class="center">
+      <div class="monitor">
+        <div class="montabs" id="montabs"></div>
+        <div class="screen" id="screen"><div class="placeholder">The video appears here when it's ready.</div></div>
+      </div>
+      <div class="timeline">
+        <div class="tlhead">
+          <b>Phrases</b><span class="muted" id="tlNote">Click a phrase to jump to it.</span>
+          <span style="margin-left:auto" class="muted" id="segMsg"></span>
+          <button class="btn sm hidden" id="saveSegs">Save &amp; re-render</button>
+        </div>
+        <div class="tlbody"><table class="phr" id="segTable"></table></div>
+      </div>
+    </div>
+    <aside class="inspector">
+      <div class="sec hidden" id="errSec"><div class="err" id="jobError"></div></div>
+      <div class="sec hidden" id="dlSec"><h3>Export</h3><div class="dl" id="downloads"></div></div>
+      <div class="sec hidden" id="passSec">
+        <h3>Passages <button class="btn quiet sm" id="addPass">+ Add</button></h3>
+        <p class="note" id="passNote"></p>
+        <div id="passList"></div>
+        <label class="check"><input type="checkbox" id="passIsti"> Starts with isti'adha</label>
+        <div style="display:flex;gap:8px;align-items:center;margin-top:10px"><button class="btn sm" id="savePass">Save &amp; redo</button><span class="muted" id="passMsg"></span></div>
+      </div>
+      <div class="sec hidden" id="warnSec"><h3>Check these</h3><div id="jobWarnings"></div></div>
+      <div class="sec"><details><summary class="muted" style="cursor:pointer">Technical log</summary><pre class="log" id="log"></pre></details></div>
+      <div class="sec"><button class="btn quiet sm danger" id="delete">Delete video</button></div>
+    </aside>
+  </div>
+</main>
+
+<!-- LIBRARY -->
+<main class="view hidden" id="view-library">
+  <div class="topbar"><h1>Footage library</h1></div>
+  <div class="libwrap">
+    <div class="chips" id="chips"></div>
+    <p class="muted">Background clips used before searching Pexels/Pixabay. Only add clips you have the rights to use. Nature only — no people, animals, text or logos. 10s+ each, 1080p or better.</p>
+    <div class="drop" id="libDrop" style="height:120px"><div class="big">Drop video clips here, or click to choose</div></div>
+    <input type="file" id="libFile" accept="video/*" multiple hidden>
+    <div class="progress hidden" id="libBar" style="margin-top:10px"><div></div></div>
+    <div class="libgrid" id="libGrid"></div>
+  </div>
+</main>
+
+<dialog id="settings">
+  <h2>Settings</h2>
+  <p class="muted">Free API keys let the app find stock footage automatically: <a href="https://www.pexels.com/api/" target="_blank">pexels.com/api</a>, <a href="https://pixabay.com/api/docs/" target="_blank">pixabay.com/api/docs</a>. Saved in <code>.env</code> on this computer only.</p>
+  <label class="f">Pexels API key</label><input type="password" id="pexelsKey" placeholder="unchanged">
+  <label class="f" style="margin-top:12px">Pixabay API key</label><input type="password" id="pixabayKey" placeholder="unchanged">
+  <div style="display:flex;gap:8px;margin-top:18px"><button class="btn" id="saveSettings">Save</button><button class="btn quiet" id="closeSettings">Close</button></div>
+</dialog>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const api = async (url, opts = {}) => {
+  const res = await fetch(url, opts);
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(body.error || `HTTP ${res.status}`);
+  return body;
+};
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const STAGES = { audio: "Preparing audio", detect: "Finding surahs", text: "Loading text", align: "Syncing to voice", segment: "Building phrases", "check-sync": "Sync preview", footage: "Choosing footage", render: "Rendering", report: "Finishing" };
+const fmt = (t) => `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padStart(4, "0")}`;
+let chapters = [];
+let current = null;
+let detail = null;
+let events = null;
+let segments = null;
+let dirty = false;
+
+// ---------------- views
+function show(view) {
+  for (const v of ["new", "projects", "job", "library"]) $(`#view-${v}`).classList.toggle("hidden", v !== view);
+  $$(".rail button[data-view]").forEach((b) => b.classList.toggle("on", b.dataset.view === view || (view === "job" && b.dataset.view === "projects")));
+  if (view === "projects") loadProjects();
+  if (view === "library") loadLibrary();
+  if (view === "new") loadClipPicker();
+  if (view !== "job") { events?.close(); events = null; current = null; history.replaceState(null, "", location.pathname); }
+}
+$$(".rail button[data-view]").forEach((b) => (b.onclick = () => show(b.dataset.view)));
+
+// ---------------- setup status
+async function loadStatus() {
+  const s = await api("/api/status");
+  const footage = s.libraryClips ? ["ok", `${s.libraryClips} library clips`] : s.pexels || s.pixabay ? ["ok", `Footage: ${[s.pexels && "Pexels", s.pixabay && "Pixabay"].filter(Boolean).join(" + ")}`] : ["warn", "No footage source — add clips or a Pexels key"];
+  const chips = [
+    [s.ffmpeg ? "ok" : "bad", s.ffmpeg ? "ffmpeg ready" : "ffmpeg missing — see README"],
+    [s.aligner ? "ok" : "bad", s.aligner ? "Voice sync ready" : "Voice sync missing — run: npm run setup:python"],
+    [s.fonts ? "ok" : "bad", s.fonts ? "Fonts ready" : "Fonts missing — run: npm run setup:fonts"],
+    footage,
+    [s.defaultLogo ? "ok" : "warn", s.defaultLogo ? "Default logo set" : "No default logo"],
+  ];
+  if (s.busy) chips.push(["warn", `Rendering ${s.busy}${s.queued ? ` (+${s.queued} queued)` : ""}`]);
+  $("#chips").innerHTML = chips.map(([c, t]) => `<span class="chip ${c}">${esc(t)}</span>`).join("");
+  const worst = chips.some(([c]) => c === "bad") ? "bad" : chips.some(([c]) => c === "warn") ? "warn" : "ok";
+  $("#healthDot").className = `dot ${worst}`;
+  $("#healthDot").title = chips.map(([, t]) => t).join("\n");
+  $("#logoNote").textContent = s.defaultLogo ? "Leave empty to use your saved logo." : "No logo uploaded = no logo in the video.";
+}
+
+// ---------------- new video
+async function initForm() {
+  chapters = await api("/api/chapters");
+  $("#surah").innerHTML = chapters.map((c) => `<option value="${c.number}">${c.number}. ${esc(c.transliteration)} (${c.ayahCount})</option>`).join("");
+  const themes = await api("/api/themes");
+  $("#theme").innerHTML = themes.map((t) => `<option>${esc(t)}</option>`).join("");
+  $("#surah").onchange = () => { $("#ayahStart").value = 1; $("#ayahEnd").value = 9999; clampAyahs(); };
+  try { $("#watermark").value = localStorage.getItem("watermark") ?? ""; } catch {}
+  $("#useLogo").onchange = () => $("#logoOpts").classList.toggle("hidden", !$("#useLogo").checked);
+  $("#detect").onchange = () => $("#manual").classList.toggle("hidden", $("#detect").checked);
+  $("#ayahStart").onchange = clampAyahs;
+  $("#ayahEnd").onchange = clampAyahs;
+  clampAyahs();
+}
+function clampAyahs() {
+  const max = chapters.find((c) => c.number === Number($("#surah").value))?.ayahCount ?? 286;
+  for (const id of ["#ayahStart", "#ayahEnd"]) { $(id).max = max; $(id).value = Math.min(max, Math.max(1, Number($(id).value) || 1)); }
+  if (Number($("#ayahEnd").value) < Number($("#ayahStart").value)) $("#ayahEnd").value = $("#ayahStart").value;
+}
+
+let audioFile = null;
+function pickAudio(f) {
+  if (!f) return;
+  audioFile = f;
+  $("#audioDrop").classList.add("has");
+  $("#dropLabel").textContent = `✓ ${f.name}`;
+  $("#dropSub").textContent = `${(f.size / 1e6).toFixed(1)} MB — click to change`;
+}
+wireDrop($("#audioDrop"), $("#audioFile"), (files) => pickAudio(files[0]));
+
+function wireDrop(zone, input, onFiles) {
+  zone.onclick = () => input.click();
+  input.onchange = () => onFiles([...input.files]);
+  zone.ondragover = (e) => { e.preventDefault(); zone.classList.add("over"); };
+  zone.ondragleave = () => zone.classList.remove("over");
+  zone.ondrop = (e) => { e.preventDefault(); zone.classList.remove("over"); onFiles([...e.dataTransfer.files]); };
+}
+
+function upload(url, file, bar) {
+  return new Promise((resolve, reject) => {
+    const xhr = new XMLHttpRequest();
+    xhr.open("PUT", url);
+    xhr.upload.onprogress = (e) => { if (bar && e.lengthComputable) bar.firstElementChild.style.width = `${(e.loaded / e.total) * 100}%`; };
+    xhr.onload = () => (xhr.status < 300 ? resolve() : reject(new Error(JSON.parse(xhr.responseText || "{}").error || `Upload failed (${xhr.status})`)));
+    xhr.onerror = () => reject(new Error("Upload failed"));
+    xhr.send(file);
+  });
+}
+
+$("#go").onclick = async () => {
+  if (!audioFile) return ($("#formMsg").textContent = "Add the recitation audio first.");
+  const formats = [$("#f169").checked && "16:9", $("#f916").checked && "9:16"].filter(Boolean);
+  if (!formats.length) return ($("#formMsg").textContent = "Pick at least one format.");
+  const detect = $("#detect").checked;
+  const job = {
+    ...(detect
+      ? { detect: true, "includesIsti'adha": false, includesBasmala: false }
+      : {
+          surah: Number($("#surah").value),
+          ayahStart: Number($("#ayahStart").value),
+          ayahEnd: Number($("#ayahEnd").value),
+          audioStartsAtAyah: Number($("#ayahStart").value),
+          "includesIsti'adha": $("#istiadha").checked,
+          includesBasmala: $("#basmala").checked,
+        }),
+    translation: $("#translation").value,
+    arabicText: $("#arabicText").value,
+    formats,
+    footageKeywords: $("#keywords").value.split("\n").map((s) => s.trim()).filter(Boolean),
+    theme: $("#theme").value,
+    prores: $("#prores").checked,
+    logo: $("#useLogo").checked,
+    watermark: $("#watermark").value.trim() || undefined,
+    footageClips: picked.length ? [...picked] : undefined,
+  };
+  try { localStorage.setItem("watermark", $("#watermark").value.trim()); } catch {}
+  $("#go").disabled = true;
+  $("#upBar").classList.remove("hidden");
+  try {
+    $("#formMsg").textContent = "Uploading…";
+    const r = await api("/api/jobs", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(job) });
+    await upload(`/api/jobs/${r.id}/audio?name=${encodeURIComponent(audioFile.name)}`, audioFile, $("#upBar"));
+    const logo = $("#logoFile").files[0];
+    if (logo && $("#useLogo").checked) await upload(`/api/jobs/${r.id}/logo?remember=${$("#rememberLogo").checked ? 1 : 0}`, logo);
+    const bg = $("#bgFile").files[0];
+    if (bg) await upload(`/api/jobs/${r.id}/background?name=${encodeURIComponent(bg.name)}`, bg);
+    await api(`/api/jobs/${r.id}/start`, { method: "POST", body: "{}" });
+    $("#formMsg").textContent = "";
+    openJob(r.id);
+  } catch (err) {
+    $("#formMsg").textContent = err.message;
+  } finally {
+    $("#go").disabled = false;
+    $("#upBar").classList.add("hidden");
+  }
+};
+
+// ---------------- projects
+const surahName = (n) => chapters.find((c) => c.number === n)?.transliteration ?? `Surah ${n}`;
+const describe = (ps) => ps.map((p) => `${surahName(p.surah)} ${p.ayahStart}–${p.ayahEnd}`).join(" · ");
+const jobTitle = (j) => (j.passages?.length ? describe(j.passages) : "Finding surahs…");
+const outUrl = (id, f, dl) => `/api/jobs/${encodeURIComponent(id)}/output/${encodeURIComponent(f)}${dl ? "?download=1" : ""}`;
+async function loadProjects() {
+  const list = await api("/api/jobs");
+  $("#projList").innerHTML = list.length
+    ? list.map((j) => `<div class="proj" data-id="${esc(j.id)}">
+        <div class="th" style="${j.thumb ? `background-image:url('${outUrl(j.id, j.thumb)}')` : ""}">${j.thumb ? "" : "No preview yet"}</div>
+        <div class="meta"><b title="${esc(jobTitle(j))}">${esc(jobTitle(j))}</b><div><span>${new Date(j.createdAt).toLocaleDateString()}</span><span class="badge ${j.state}">${j.state}</span></div></div>
+      </div>`).join("")
+    : `<div class="empty">No videos yet. Press <b>New</b> to make one.</div>`;
+  $$(".proj").forEach((el) => (el.onclick = () => openJob(el.dataset.id)));
+}
+
+// ---------------- editor
+async function openJob(id) {
+  history.replaceState(null, "", `#job=${encodeURIComponent(id)}`);
+  show("job");
+  current = id;
+  dirty = false;
+  monitorKey = "";
+  await refreshJob();
+  events?.close();
+  events = new EventSource(`/api/jobs/${id}/events`);
+  events.addEventListener("status", (e) => { const r = JSON.parse(e.data); renderStatus(r); if (r.state === "done" || r.state === "failed" || Object.values(r.stages).includes("done")) refreshJobSoon(); });
+  events.addEventListener("log", (e) => { const log = $("#log"); log.textContent += JSON.parse(e.data) + "\n"; log.scrollTop = log.scrollHeight; });
+}
+let refreshTimer;
+function refreshJobSoon() { clearTimeout(refreshTimer); refreshTimer = setTimeout(refreshJob, 400); }
+
+function renderStatus(r) {
+  $("#jobTitle").textContent = jobTitle(r);
+  $("#jobState").className = `badge ${r.state}`;
+  $("#jobState").textContent = r.state;
+  $("#stages").innerHTML = Object.keys(STAGES).map((k) => `<span class="${r.stages[k]}" title="${STAGES[k]}"></span>`).join("");
+  const runningStage = Object.keys(STAGES).find((k) => r.stages[k] === "running");
+  $("#stageLabel").textContent = r.state === "running" && runningStage ? `${STAGES[runningStage]}…` : r.state === "queued" ? "Waiting in queue…" : "";
+  $("#errSec").classList.toggle("hidden", !r.error);
+  $("#jobError").textContent = r.error ?? "";
+  $("#retry").classList.toggle("hidden", r.state !== "failed");
+  $("#cancel").classList.toggle("hidden", r.state !== "running" && r.state !== "queued");
+  loadStatus();
+}
+
+let monitorKey = "";
+let monitorChoice = null;
+function renderMonitor(d) {
+  const finals = d.outputs.filter((f) => /-(16x9|9x16)\.mp4$/.test(f));
+  const sync = d.outputs.find((f) => f.endsWith("-sync-check.mp4"));
+  const tabs = [...(d.state === "done" ? finals.map((f) => [f, f.includes("9x16") ? "9:16" : "16:9"]) : []), ...(sync ? [[sync, "Sync preview"]] : [])];
+  if (!tabs.some(([f]) => f === monitorChoice)) monitorChoice = tabs[0]?.[0] ?? null;
+  const key = tabs.map(([f]) => f).join("|") + "#" + monitorChoice + "#" + d.state;
+  if (key === monitorKey) return;
+  monitorKey = key;
+  $("#montabs").innerHTML = tabs.map(([f, l]) => `<button data-f="${esc(f)}" class="${f === monitorChoice ? "on" : ""}">${l}</button>`).join("");
+  $$("#montabs button").forEach((b) => (b.onclick = () => { monitorChoice = b.dataset.f; monitorKey = ""; renderMonitor(detail); }));
+  $("#screen").innerHTML = monitorChoice
+    ? `<video id="player" controls preload="metadata" src="${outUrl(d.id, monitorChoice)}?v=${Date.now()}"></video>`
+    : `<div class="placeholder">${d.state === "running" || d.state === "queued" ? "Working on it — the preview appears here." : "The video appears here when it's ready."}</div>`;
+  const player = $("#player");
+  if (player) player.ontimeupdate = () => markNow(player.currentTime - (d.leadIn ?? 0));
+}
+
+function markNow(t) {
+  if (!segments) return;
+  const i = segments.findLastIndex((s) => s.start <= t + 0.01);
+  $$("#segTable tr").forEach((tr) => tr.classList.toggle("now", Number(tr.dataset.i) === i && t < segments[i].end));
+}
+
+async function refreshJob() {
+  if (!current) return;
+  const d = await api(`/api/jobs/${current}`);
+  detail = d;
+  renderStatus(d);
+  $("#log").textContent = d.log;
+  renderMonitor(d);
+
+  const finals = d.outputs.filter((f) => /-(16x9|9x16)\.(mp4|mov)$/.test(f) || f.includes("-thumbnail") || f.endsWith("-report.json"));
+  $("#dlSec").classList.toggle("hidden", d.state !== "done" || !finals.length);
+  const label = (f) => f.endsWith(".mov") ? "ProRes (.mov)" : f.endsWith("-report.json") ? "QA report" : f.includes("-thumbnail") ? `Thumbnail ${f.includes("9x16") ? "9:16" : "16:9"}` : `Video ${f.includes("9x16") ? "9:16" : "16:9"}`;
+  $("#downloads").innerHTML = finals.sort((a, b) => (a.endsWith(".mp4") ? -1 : 0) - (b.endsWith(".mp4") ? -1 : 0)).map((f) => `<a href="${outUrl(d.id, f, 1)}"><b>${label(f)}</b><span>Download</span></a>`).join("");
+
+  const warns = [...(d.alignmentMeta?.warnings ?? []).map((w) => `${w.surah ? `${surahName(w.surah)} ` : "Ayah "}${w.ayah}: ${w.message}`), ...(d.report?.footageWarnings ?? [])];
+  if (d.report && !d.report.automatedChecks.audioOk) warns.push(`Audio loudness ${d.report.automatedChecks.audioLufs} LUFS / peak ${d.report.automatedChecks.audioTruePeak} dBTP — check the result.`);
+  $("#warnSec").classList.toggle("hidden", !warns.length);
+  $("#jobWarnings").innerHTML = warns.map((w) => `<div class="warn">${esc(w)}</div>`).join("");
+
+  renderPassages(d);
+  if (!dirty) {
+    segments = d.segments;
+    renderSegments();
+  }
+}
+
+let passages = [];
+function renderPassages(d) {
+  const show = !d.running && d.state !== "queued" && (d.passages.length || d.state === "failed");
+  $("#passSec").classList.toggle("hidden", !show);
+  if (!show) return;
+  passages = d.passages.map((p) => ({ ...p }));
+  if (!passages.length) passages.push({ surah: 1, ayahStart: 1, ayahEnd: 7, basmala: false });
+  $("#passIsti").checked = d.istiadha;
+  $("#passNote").textContent = d.detected
+    ? (d.passages.length ? "Found automatically. Fix anything wrong, then Save & redo." : "Couldn't find the passage — enter it here.")
+    : "The surahs and ayahs in this recording, in order.";
+  drawPassages();
+}
+function drawPassages() {
+  const opts = (sel) => chapters.map((c) => `<option value="${c.number}" ${c.number === sel ? "selected" : ""}>${c.number}. ${esc(c.transliteration)}</option>`).join("");
+  $("#passList").innerHTML = passages.map((p, i) => `
+    <div class="passage">
+      <select data-k="surah" data-i="${i}">${opts(p.surah)}</select>
+      <input type="number" min="1" data-k="ayahStart" data-i="${i}" value="${p.ayahStart}" title="From ayah">
+      <input type="number" min="1" data-k="ayahEnd" data-i="${i}" value="${p.ayahEnd}" title="To ayah">
+      ${passages.length > 1 ? `<button class="x" data-rm="${i}" title="Remove">×</button>` : "<span></span>"}
+    </div>
+    <label class="bas"><input type="checkbox" data-k="basmala" data-i="${i}" ${p.basmala ? "checked" : ""}> basmala before</label>`).join("");
+  $$("#passList [data-k]").forEach((el) => (el.onchange = () => {
+    const p = passages[Number(el.dataset.i)];
+    p[el.dataset.k] = el.type === "checkbox" ? el.checked : Number(el.value);
+    if (el.dataset.k === "surah") { p.ayahStart = 1; p.ayahEnd = chapters.find((c) => c.number === p.surah)?.ayahCount ?? 1; p.basmala = p.surah !== 1 && p.surah !== 9; drawPassages(); }
+  }));
+  $$("#passList [data-rm]").forEach((b) => (b.onclick = () => { passages.splice(Number(b.dataset.rm), 1); drawPassages(); }));
+}
+$("#addPass").onclick = () => { passages.push({ surah: 1, ayahStart: 1, ayahEnd: 7, basmala: false }); drawPassages(); };
+$("#savePass").onclick = async () => {
+  $("#passMsg").textContent = "";
+  try {
+    await api(`/api/jobs/${current}/passages`, { method: "PUT", body: JSON.stringify({ passages, istiadha: $("#passIsti").checked }) });
+    await api(`/api/jobs/${current}/start`, { method: "POST", body: JSON.stringify({ from: "text" }) });
+    dirty = false;
+    refreshJobSoon();
+  } catch (err) { $("#passMsg").textContent = err.message; }
+};
+
+function renderSegments() {
+  const has = Array.isArray(segments) && segments.length;
+  $("#saveSegs").classList.toggle("hidden", !has || detail?.running || !dirty);
+  $("#tlNote").textContent = has ? "Click a phrase to jump to it. − / + moves its start by 0.1s; in English only **bold** markers may change." : "Phrases appear here after syncing.";
+  if (!has) return ($("#segTable").innerHTML = "");
+  const amiri = detail?.job?.arabicText === "tanzil";
+  $("#segTable").innerHTML = segments.map((s, i) => `
+    <tr data-i="${i}">
+      <td class="t"><span class="nudge"><button type="button" data-i="${i}" data-d="-0.1">−</button><span>${fmt(s.start)}</span><button type="button" data-i="${i}" data-d="0.1">+</button></span></td>
+      <td class="ay">${s.surah}:${s.ayah}</td>
+      <td class="ar ${amiri ? "amiri" : ""}">${esc(s.arabic)}${s.ayahEnd ? `&nbsp;${esc(s.ayahEnd)}` : ""}</td>
+      <td class="en"><textarea data-en="${i}" rows="2">${esc(s.english)}</textarea></td>
+    </tr>`).join("");
+  $$("#segTable tr").forEach((tr) => (tr.onclick = (e) => {
+    if (e.target.closest("button, textarea")) return;
+    const p = $("#player");
+    if (p) { p.currentTime = Math.max(0, segments[Number(tr.dataset.i)].start + (detail?.leadIn ?? 0)); p.play(); }
+  }));
+  $$(".nudge button").forEach((b) => (b.onclick = () => {
+    const i = Number(b.dataset.i);
+    const prev = segments[i - 1], next = segments[i + 1];
+    const t = Math.round((segments[i].start + Number(b.dataset.d)) * 100) / 100;
+    if ((prev && t <= prev.start + 0.2) || (next && t >= next.start - 0.2) || t < 0) return;
+    segments[i].start = t;
+    if (prev && prev.end > t - 0.01) prev.end = t;
+    dirty = true;
+    renderSegments();
+  }));
+  $$("textarea[data-en]").forEach((inp) => (inp.oninput = () => { segments[Number(inp.dataset.en)].english = inp.value; dirty = true; $("#saveSegs").classList.remove("hidden"); }));
+}
+
+$("#saveSegs").onclick = async () => {
+  $("#segMsg").textContent = "";
+  try {
+    await api(`/api/jobs/${current}/segments`, { method: "PUT", body: JSON.stringify(segments) });
+    await api(`/api/jobs/${current}/start`, { method: "POST", body: JSON.stringify({ from: "check-sync" }) });
+    dirty = false;
+    $("#segMsg").textContent = "Saved — re-rendering…";
+    refreshJobSoon();
+  } catch (err) { $("#segMsg").textContent = err.message; }
+};
+$("#retry").onclick = async () => { await api(`/api/jobs/${current}/start`, { method: "POST", body: "{}" }); refreshJobSoon(); };
+$("#delete").onclick = async () => { if (!confirm("Delete this video and all its files?")) return; await api(`/api/jobs/${current}`, { method: "DELETE" }); show("projects"); };
+$("#back").onclick = () => show("projects");
+$("#cancel").onclick = async () => { await api(`/api/jobs/${current}/cancel`, { method: "POST", body: "{}" }); refreshJobSoon(); };
+
+// ---------------- clip picker (new video form)
+let picked = [];
+async function loadClipPicker() {
+  const files = await api("/api/library").catch(() => []);
+  picked = picked.filter((n) => files.some((f) => f.name === n));
+  $("#clipPick").classList.toggle("hidden", !files.length);
+  $("#clipGrid").innerHTML = files.map((f) => `<button type="button" data-clip="${esc(f.name)}" title="${esc(f.name)}"><video muted preload="metadata" src="/api/library/${encodeURIComponent(f.name)}#t=1" onmouseenter="this.play()" onmouseleave="this.pause()"></video><b></b></button>`).join("");
+  const paint = () => {
+    $$("[data-clip]").forEach((b) => {
+      const i = picked.indexOf(b.dataset.clip);
+      b.classList.toggle("on", i >= 0);
+      b.querySelector("b").textContent = i >= 0 ? i + 1 : "";
+    });
+    $("#clipPickNote").textContent = picked.length
+      ? `${picked.length} picked — used in this order (repeated if the video is longer). Click again to remove.`
+      : "Click clips to use only those, in that order. None picked = all clips, mixed.";
+  };
+  $$("[data-clip]").forEach((b) => (b.onclick = () => {
+    const n = b.dataset.clip;
+    picked = picked.includes(n) ? picked.filter((x) => x !== n) : [...picked, n];
+    paint();
+  }));
+  paint();
+}
+
+// ---------------- library
+async function loadLibrary() {
+  loadStatus();
+  const files = await api("/api/library");
+  $("#libGrid").innerHTML = files.length
+    ? files.map((f) => `<div class="clip"><video muted preload="metadata" src="/api/library/${encodeURIComponent(f.name)}#t=1" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+        <div><span title="${esc(f.name)}">${esc(f.name)}</span><button class="btn quiet sm danger" data-del="${esc(f.name)}">Remove</button></div></div>`).join("")
+    : `<div class="muted">No clips yet.</div>`;
+  $$("[data-del]").forEach((b) => (b.onclick = async () => { await api(`/api/library/${encodeURIComponent(b.dataset.del)}`, { method: "DELETE" }); loadLibrary(); }));
+}
+wireDrop($("#libDrop"), $("#libFile"), async (files) => {
+  $("#libBar").classList.remove("hidden");
+  try { for (const f of files) await upload(`/api/library/${encodeURIComponent(f.name)}`, f, $("#libBar")); }
+  catch (err) { alert(err.message); }
+  $("#libBar").classList.add("hidden");
+  loadLibrary();
+});
+
+// ---------------- settings
+$("#openSettings").onclick = () => $("#settings").showModal();
+$("#closeSettings").onclick = () => $("#settings").close();
+$("#saveSettings").onclick = async () => {
+  const body = {};
+  if ($("#pexelsKey").value) body.pexelsKey = $("#pexelsKey").value;
+  if ($("#pixabayKey").value) body.pixabayKey = $("#pixabayKey").value;
+  await api("/api/settings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  $("#pexelsKey").value = $("#pixabayKey").value = "";
+  $("#settings").close();
+  loadStatus();
+};
+
+initForm().then(() => {
+  loadStatus();
+  loadClipPicker();
+  const m = /^#job=(.+)$/.exec(location.hash);
+  if (m) openJob(decodeURIComponent(m[1]));
+});
+</script>
+</body>
+</html>

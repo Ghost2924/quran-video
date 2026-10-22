@@ -1,0 +1,2655 @@
+{
+ "surah": 26,
+ "edition": "wbw-en",
+ "source": {
+  "kind": "quran.com",
+  "location": "https://api.quran.com/api/v4/verses/by_chapter/26?words=true&word_fields=text_qpc_hafs&per_page=300",
+  "fetchedAt": "2026-10-21T17:44:30.969Z",
+  "note": "glosses: used to cut the translation, never shown"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "",
+   "words": [
+    "Ta Seem Meem"
+   ]
+  },
+  {
+   "ayah": 2,
+   "text": "",
+   "words": [
+    "These",
+    "(are the) Verses",
+    "(of) the Book",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 3,
+   "text": "",
+   "words": [
+    "Perhaps you",
+    "(would) kill",
+    "yourself",
+    "that not",
+    "they become",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 4,
+   "text": "",
+   "words": [
+    "If",
+    "We will",
+    "We can send down",
+    "to them",
+    "from",
+    "the sky",
+    "a Sign",
+    "so would bend",
+    "their necks",
+    "to it",
+    "(in) humility"
+   ]
+  },
+  {
+   "ayah": 5,
+   "text": "",
+   "words": [
+    "And (does) not",
+    "come to them",
+    "any",
+    "reminder",
+    "from",
+    "the Most Gracious",
+    "new",
+    "but",
+    "they",
+    "from it",
+    "turn away"
+   ]
+  },
+  {
+   "ayah": 6,
+   "text": "",
+   "words": [
+    "So verily",
+    "they have denied",
+    "then will come to them",
+    "the news",
+    "(of) what",
+    "they used",
+    "at it",
+    "(to) mock"
+   ]
+  },
+  {
+   "ayah": 7,
+   "text": "",
+   "words": [
+    "Do not",
+    "they see",
+    "at",
+    "the earth ",
+    "how many",
+    "We produced",
+    "in it",
+    "of",
+    "every",
+    "kind",
+    "noble"
+   ]
+  },
+  {
+   "ayah": 8,
+   "text": "",
+   "words": [
+    "Indeed",
+    "in",
+    "that",
+    "surely (is) a sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 9,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely, He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 10,
+   "text": "",
+   "words": [
+    "And when",
+    "your Lord called",
+    "your Lord called",
+    "Musa",
+    "[that]",
+    "Go",
+    "(to) the people",
+    "(who are) wrongdoers"
+   ]
+  },
+  {
+   "ayah": 11,
+   "text": "",
+   "words": [
+    "(The) people",
+    "(of) Firaun",
+    "Will not",
+    "they fear"
+   ]
+  },
+  {
+   "ayah": 12,
+   "text": "",
+   "words": [
+    "He said",
+    "My Lord",
+    "Indeed, I",
+    "[I] fear",
+    "that",
+    "they will deny me"
+   ]
+  },
+  {
+   "ayah": 13,
+   "text": "",
+   "words": [
+    "And straitens",
+    "my breast",
+    "and not",
+    "expresses well",
+    "my tongue",
+    "so send",
+    "for",
+    "Harun"
+   ]
+  },
+  {
+   "ayah": 14,
+   "text": "",
+   "words": [
+    "And they have",
+    "against me",
+    "a crime",
+    "so I fear",
+    "that",
+    "they will kill me"
+   ]
+  },
+  {
+   "ayah": 15,
+   "text": "",
+   "words": [
+    "He said",
+    "Nay",
+    "go both of you",
+    "with Our Signs",
+    "Indeed, We",
+    "(are) with you",
+    "listening"
+   ]
+  },
+  {
+   "ayah": 16,
+   "text": "",
+   "words": [
+    "So go both of you",
+    "(to) Firaun",
+    "and say",
+    "'Indeed, we",
+    "(are the) Messenger",
+    "(of the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 17,
+   "text": "",
+   "words": [
+    "[That]",
+    "send",
+    "with us",
+    "(the) Children of Israel.'",
+    "(the) Children of Israel.'"
+   ]
+  },
+  {
+   "ayah": 18,
+   "text": "",
+   "words": [
+    "He said",
+    "Did not",
+    "we bring you up",
+    "among us",
+    "(as) a child",
+    "and you remained",
+    "among us",
+    "of",
+    "your life",
+    "years"
+   ]
+  },
+  {
+   "ayah": 19,
+   "text": "",
+   "words": [
+    "And you did",
+    "your deed",
+    "which",
+    "you did",
+    "and you",
+    "(were) of",
+    "the ungrateful"
+   ]
+  },
+  {
+   "ayah": 20,
+   "text": "",
+   "words": [
+    "He said",
+    "I did it",
+    "when",
+    "I",
+    "(was) of",
+    "those who are astray"
+   ]
+  },
+  {
+   "ayah": 21,
+   "text": "",
+   "words": [
+    "So I fled",
+    "from you",
+    "when",
+    "I feared you",
+    "But granted",
+    "to me",
+    "my Lord",
+    "judgment",
+    "and made me",
+    "of",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 22,
+   "text": "",
+   "words": [
+    "And this",
+    "(is the) favor",
+    "with which you reproach",
+    "[on] me",
+    "that",
+    "you have enslaved",
+    "(the) Children of Israel",
+    "(the) Children of Israel"
+   ]
+  },
+  {
+   "ayah": 23,
+   "text": "",
+   "words": [
+    "Firaun said",
+    "Firaun said",
+    "And what",
+    "(is the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 24,
+   "text": "",
+   "words": [
+    "He said",
+    "Lord",
+    "(of) the heavens",
+    "and the earth",
+    "and whatever",
+    "(is) between them",
+    "if",
+    "you (should) be",
+    "convinced"
+   ]
+  },
+  {
+   "ayah": 25,
+   "text": "",
+   "words": [
+    "He said",
+    "to those",
+    "around him",
+    "Do not",
+    "you hear"
+   ]
+  },
+  {
+   "ayah": 26,
+   "text": "",
+   "words": [
+    "He said",
+    "Your Lord",
+    "and (the) Lord",
+    "(of) your forefathers",
+    "(of) your forefathers"
+   ]
+  },
+  {
+   "ayah": 27,
+   "text": "",
+   "words": [
+    "He said",
+    "Indeed",
+    "your Messenger",
+    "who",
+    "has been sent",
+    "to you",
+    "(is) surely mad"
+   ]
+  },
+  {
+   "ayah": 28,
+   "text": "",
+   "words": [
+    "He said",
+    "Lord",
+    "(of) the east",
+    "and the west",
+    "and whatever",
+    "(is) between them",
+    "if",
+    "you were",
+    "(to) reason"
+   ]
+  },
+  {
+   "ayah": 29,
+   "text": "",
+   "words": [
+    "He said",
+    "If",
+    "you take",
+    "a god",
+    "other than me",
+    "I will surely make you",
+    "among",
+    "those imprisoned"
+   ]
+  },
+  {
+   "ayah": 30,
+   "text": "",
+   "words": [
+    "He said",
+    "Even if",
+    "I bring you",
+    "something",
+    "manifest"
+   ]
+  },
+  {
+   "ayah": 31,
+   "text": "",
+   "words": [
+    "He said",
+    "Then bring",
+    "it",
+    "if",
+    "you are",
+    "of",
+    "the truthful"
+   ]
+  },
+  {
+   "ayah": 32,
+   "text": "",
+   "words": [
+    "So he threw",
+    "his staff",
+    "and behold",
+    "It",
+    "(was) a serpent",
+    "manifest"
+   ]
+  },
+  {
+   "ayah": 33,
+   "text": "",
+   "words": [
+    "And he drew out",
+    "his hand",
+    "and behold",
+    "It",
+    "(was) white",
+    "for the observers"
+   ]
+  },
+  {
+   "ayah": 34,
+   "text": "",
+   "words": [
+    "He said",
+    "to the chiefs",
+    "around him",
+    "Indeed",
+    "this",
+    "(is) surely a magician",
+    "learned"
+   ]
+  },
+  {
+   "ayah": 35,
+   "text": "",
+   "words": [
+    "He wants",
+    "to",
+    "drive you out",
+    "from",
+    "your land",
+    "by his magic",
+    "so what",
+    "(do) you advise"
+   ]
+  },
+  {
+   "ayah": 36,
+   "text": "",
+   "words": [
+    "They said",
+    "Postpone him",
+    "and his brother",
+    "and send",
+    "in",
+    "the cities",
+    "gatherers "
+   ]
+  },
+  {
+   "ayah": 37,
+   "text": "",
+   "words": [
+    "They (will) bring to you",
+    "every",
+    "magician",
+    "learned"
+   ]
+  },
+  {
+   "ayah": 38,
+   "text": "",
+   "words": [
+    "So were assembled",
+    "the magicians",
+    "for (the) appointment",
+    "(on) a day",
+    "well-known"
+   ]
+  },
+  {
+   "ayah": 39,
+   "text": "",
+   "words": [
+    "And it was said",
+    "to the people",
+    "Will",
+    "you",
+    "assemble"
+   ]
+  },
+  {
+   "ayah": 40,
+   "text": "",
+   "words": [
+    "That we may",
+    "follow",
+    "the magicians",
+    "if",
+    "they are",
+    "they are",
+    "the victorious"
+   ]
+  },
+  {
+   "ayah": 41,
+   "text": "",
+   "words": [
+    "So when",
+    "came",
+    "the magicians",
+    "they said",
+    "to Firaun",
+    "Is there",
+    "for us",
+    "a reward",
+    "if",
+    "we are",
+    "we are",
+    "the victorious"
+   ]
+  },
+  {
+   "ayah": 42,
+   "text": "",
+   "words": [
+    "He said",
+    "Yes",
+    "and indeed you",
+    "then",
+    "surely (will be) of",
+    "the ones who are brought near"
+   ]
+  },
+  {
+   "ayah": 43,
+   "text": "",
+   "words": [
+    "Said",
+    "to them",
+    "Musa",
+    "Throw",
+    "what",
+    "you",
+    "(are) going to throw"
+   ]
+  },
+  {
+   "ayah": 44,
+   "text": "",
+   "words": [
+    "So they threw",
+    "their ropes",
+    "and their staffs",
+    "and said",
+    "By the might",
+    "(of) Firaun",
+    "indeed, we",
+    "surely, we",
+    "(are) the victorious"
+   ]
+  },
+  {
+   "ayah": 45,
+   "text": "",
+   "words": [
+    "Then threw",
+    "Musa",
+    "his staff",
+    "and behold",
+    "It",
+    "swallowed",
+    "what",
+    "they falsified"
+   ]
+  },
+  {
+   "ayah": 46,
+   "text": "",
+   "words": [
+    "Then fell down",
+    "the magicians",
+    "prostrate"
+   ]
+  },
+  {
+   "ayah": 47,
+   "text": "",
+   "words": [
+    "They said",
+    "We believe",
+    "in (the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 48,
+   "text": "",
+   "words": [
+    "Lord",
+    "(of) Musa",
+    "and Harun"
+   ]
+  },
+  {
+   "ayah": 49,
+   "text": "",
+   "words": [
+    "He said",
+    "You believed",
+    "in him",
+    "before",
+    "[that]",
+    "I gave permission",
+    "to you",
+    "Indeed, he",
+    "(is) surely your chief",
+    "who",
+    "has taught you",
+    "the magic",
+    "so surely soon",
+    "you will know",
+    "I will surely cut off",
+    "your hands",
+    "and your feet",
+    "of",
+    "opposite sides",
+    "and I will surely crucify you",
+    "all"
+   ]
+  },
+  {
+   "ayah": 50,
+   "text": "",
+   "words": [
+    "They said",
+    "No",
+    "harm",
+    "Indeed, we",
+    "to",
+    "our Lord",
+    "(will) return"
+   ]
+  },
+  {
+   "ayah": 51,
+   "text": "",
+   "words": [
+    "Indeed, we",
+    "hope",
+    "that",
+    "will forgive",
+    "us",
+    "our Lord",
+    "our sins",
+    "because",
+    "we are",
+    "(the) first",
+    "(of) the believers"
+   ]
+  },
+  {
+   "ayah": 53,
+   "text": "",
+   "words": [
+    "Then sent",
+    "Firaun",
+    "in",
+    "the cities",
+    "gatherers"
+   ]
+  },
+  {
+   "ayah": 54,
+   "text": "",
+   "words": [
+    "Indeed",
+    "these",
+    "(are) certainly a band",
+    "small"
+   ]
+  },
+  {
+   "ayah": 55,
+   "text": "",
+   "words": [
+    "And indeed, they",
+    "[to] us",
+    "(are) surely enraging"
+   ]
+  },
+  {
+   "ayah": 56,
+   "text": "",
+   "words": [
+    "And indeed, we",
+    "(are) surely a multitude",
+    "forewarned"
+   ]
+  },
+  {
+   "ayah": 57,
+   "text": "",
+   "words": [
+    "So We expelled them",
+    "from",
+    "gardens",
+    "and springs"
+   ]
+  },
+  {
+   "ayah": 58,
+   "text": "",
+   "words": [
+    "And treasures",
+    "and a place",
+    "honorable"
+   ]
+  },
+  {
+   "ayah": 59,
+   "text": "",
+   "words": [
+    "Thus",
+    "And We caused to inherit them",
+    "(the) Children of Israel",
+    "(the) Children of Israel"
+   ]
+  },
+  {
+   "ayah": 60,
+   "text": "",
+   "words": [
+    "So they followed them",
+    "(at) sunrise"
+   ]
+  },
+  {
+   "ayah": 61,
+   "text": "",
+   "words": [
+    "Then when",
+    "saw each other",
+    "the two hosts",
+    "said",
+    "(the) companions",
+    "(of) Musa",
+    "Indeed, we",
+    "(are) surely to be overtaken"
+   ]
+  },
+  {
+   "ayah": 62,
+   "text": "",
+   "words": [
+    "He said",
+    "Nay",
+    "indeed",
+    "with me",
+    "(is) my Lord",
+    "He will guide me"
+   ]
+  },
+  {
+   "ayah": 63,
+   "text": "",
+   "words": [
+    "Then We inspired",
+    "to",
+    "Musa",
+    "[that]",
+    "Strike",
+    "with your staff",
+    "the sea",
+    "So it parted",
+    "and became",
+    "each",
+    "part",
+    "like the mountain",
+    "[the] great"
+   ]
+  },
+  {
+   "ayah": 64,
+   "text": "",
+   "words": [
+    "And We brought near",
+    "there",
+    "the others"
+   ]
+  },
+  {
+   "ayah": 65,
+   "text": "",
+   "words": [
+    "And We saved",
+    "Musa",
+    "and who",
+    "(were) with him",
+    "all"
+   ]
+  },
+  {
+   "ayah": 66,
+   "text": "",
+   "words": [
+    "Then",
+    "We drowned",
+    "the others"
+   ]
+  },
+  {
+   "ayah": 67,
+   "text": "",
+   "words": [
+    "Indeed",
+    "in",
+    "that",
+    "surely (is) a Sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 68,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 69,
+   "text": "",
+   "words": [
+    "And recite",
+    "to them",
+    "(the) news",
+    "(of) Ibrahim"
+   ]
+  },
+  {
+   "ayah": 70,
+   "text": "",
+   "words": [
+    "When",
+    "he said",
+    "to his father",
+    "and his people",
+    "What",
+    "(do) you worship"
+   ]
+  },
+  {
+   "ayah": 71,
+   "text": "",
+   "words": [
+    "They said",
+    "We worship",
+    "idols",
+    "so we will remain",
+    "to them",
+    "devoted"
+   ]
+  },
+  {
+   "ayah": 72,
+   "text": "",
+   "words": [
+    "He said",
+    "Do",
+    "they hear you",
+    "when",
+    "you call"
+   ]
+  },
+  {
+   "ayah": 73,
+   "text": "",
+   "words": [
+    "Or",
+    "(do) they benefit you",
+    "or",
+    "they harm (you)"
+   ]
+  },
+  {
+   "ayah": 74,
+   "text": "",
+   "words": [
+    "They said",
+    "Nay",
+    "but we found",
+    "our forefathers",
+    "like that ",
+    "doing"
+   ]
+  },
+  {
+   "ayah": 75,
+   "text": "",
+   "words": [
+    "He said",
+    "Do you see",
+    "what",
+    "you have been",
+    "worshipping"
+   ]
+  },
+  {
+   "ayah": 76,
+   "text": "",
+   "words": [
+    "You",
+    "and your forefathers",
+    "and your forefathers"
+   ]
+  },
+  {
+   "ayah": 77,
+   "text": "",
+   "words": [
+    "Indeed, they",
+    "(are) enemies",
+    "to me",
+    "except",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 78,
+   "text": "",
+   "words": [
+    "The One Who",
+    "created me",
+    "and He",
+    "guides me"
+   ]
+  },
+  {
+   "ayah": 79,
+   "text": "",
+   "words": [
+    "And the One Who",
+    "[He]",
+    "gives me food",
+    "and gives me drink"
+   ]
+  },
+  {
+   "ayah": 80,
+   "text": "",
+   "words": [
+    "And when",
+    "I am ill",
+    "then He",
+    "cures me"
+   ]
+  },
+  {
+   "ayah": 81,
+   "text": "",
+   "words": [
+    "And the One Who",
+    "will cause me to die",
+    "then",
+    "he will give me life"
+   ]
+  },
+  {
+   "ayah": 82,
+   "text": "",
+   "words": [
+    "And the One Who ",
+    "I hope",
+    "that",
+    "He will forgive",
+    "for me",
+    "my faults",
+    "(on the) Day",
+    "(of) the Judgment"
+   ]
+  },
+  {
+   "ayah": 83,
+   "text": "",
+   "words": [
+    "My Lord",
+    "Grant",
+    "[for] me",
+    "wisdom",
+    "and join me",
+    "with the righteous"
+   ]
+  },
+  {
+   "ayah": 84,
+   "text": "",
+   "words": [
+    "And grant",
+    "[for] me",
+    "a mention",
+    "(of) honor",
+    "among",
+    "the later (generations)"
+   ]
+  },
+  {
+   "ayah": 85,
+   "text": "",
+   "words": [
+    "And make me",
+    "of",
+    "(the) inheritors",
+    "(of) Garden(s)",
+    "(of) Delight"
+   ]
+  },
+  {
+   "ayah": 86,
+   "text": "",
+   "words": [
+    "And forgive",
+    "my father",
+    "Indeed, he",
+    "is",
+    "of",
+    "those astray"
+   ]
+  },
+  {
+   "ayah": 87,
+   "text": "",
+   "words": [
+    "And (do) not",
+    "disgrace me",
+    "(on the) Day",
+    "they are resurrected"
+   ]
+  },
+  {
+   "ayah": 88,
+   "text": "",
+   "words": [
+    "(The) Day",
+    "not",
+    "will benefit",
+    "wealth",
+    "and not",
+    "sons"
+   ]
+  },
+  {
+   "ayah": 89,
+   "text": "",
+   "words": [
+    "Except",
+    "(he) who",
+    "comes",
+    "(to) Allah",
+    "with a heart",
+    "sound"
+   ]
+  },
+  {
+   "ayah": 90,
+   "text": "",
+   "words": [
+    "And (will be) brought near",
+    "the Paradise",
+    "for the righteous"
+   ]
+  },
+  {
+   "ayah": 91,
+   "text": "",
+   "words": [
+    "And (will be) made manifest",
+    "the Hellfire",
+    "to the deviators"
+   ]
+  },
+  {
+   "ayah": 92,
+   "text": "",
+   "words": [
+    "And it will be said",
+    "to them",
+    "Where",
+    "(is) that",
+    "you used",
+    "(to) worship"
+   ]
+  },
+  {
+   "ayah": 93,
+   "text": "",
+   "words": [
+    "Besides Allah",
+    "Besides Allah",
+    "Besides Allah",
+    "Can",
+    "they help you",
+    "or",
+    "help themselves"
+   ]
+  },
+  {
+   "ayah": 94,
+   "text": "",
+   "words": [
+    "Then they will be overturned",
+    "into it",
+    "they",
+    "and the deviators"
+   ]
+  },
+  {
+   "ayah": 95,
+   "text": "",
+   "words": [
+    "And (the) hosts",
+    "(of) Iblis",
+    "all together"
+   ]
+  },
+  {
+   "ayah": 96,
+   "text": "",
+   "words": [
+    "They (will) say",
+    "while they",
+    "in it",
+    "(are) disputing"
+   ]
+  },
+  {
+   "ayah": 97,
+   "text": "",
+   "words": [
+    "By Allah",
+    "indeed",
+    "we were",
+    "surely in",
+    "error",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 98,
+   "text": "",
+   "words": [
+    "When",
+    "we equated you",
+    "with (the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 99,
+   "text": "",
+   "words": [
+    "And not",
+    "misguided us",
+    "except",
+    "the criminals"
+   ]
+  },
+  {
+   "ayah": 100,
+   "text": "",
+   "words": [
+    "So (now) not",
+    "we have",
+    "any",
+    "intercessors"
+   ]
+  },
+  {
+   "ayah": 101,
+   "text": "",
+   "words": [
+    "And not",
+    "a friend",
+    "close"
+   ]
+  },
+  {
+   "ayah": 102,
+   "text": "",
+   "words": [
+    "Then if",
+    "that",
+    "we had",
+    "a return",
+    "then we could be",
+    "of",
+    "the believers"
+   ]
+  },
+  {
+   "ayah": 103,
+   "text": "",
+   "words": [
+    "Indeed",
+    "in",
+    "that",
+    "surely is a Sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 104,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 105,
+   "text": "",
+   "words": [
+    "Denied",
+    "(the) people",
+    "(of) Nuh",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 106,
+   "text": "",
+   "words": [
+    "When",
+    "said",
+    "to them",
+    "their brother",
+    "Nuh",
+    "Will not",
+    "you fear (Allah)"
+   ]
+  },
+  {
+   "ayah": 107,
+   "text": "",
+   "words": [
+    "Indeed, I am",
+    "to you",
+    "a Messenger",
+    "trustworthy"
+   ]
+  },
+  {
+   "ayah": 108,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 109,
+   "text": "",
+   "words": [
+    "And not",
+    "I ask (of) you",
+    "for it",
+    "any",
+    "payment",
+    "Not",
+    "(is) my payment",
+    "but",
+    "from",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 110,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 112,
+   "text": "",
+   "words": [
+    "He said",
+    "And what",
+    "(do) I know",
+    "of what",
+    "they used",
+    "(to) do"
+   ]
+  },
+  {
+   "ayah": 113,
+   "text": "",
+   "words": [
+    "Verily",
+    "their account",
+    "(is) but",
+    "upon",
+    "my Lord",
+    "if",
+    "you perceive"
+   ]
+  },
+  {
+   "ayah": 114,
+   "text": "",
+   "words": [
+    "And not",
+    "I am",
+    "the one to drive away",
+    "the believers"
+   ]
+  },
+  {
+   "ayah": 115,
+   "text": "",
+   "words": [
+    "Not",
+    "I am",
+    "but",
+    "a warner",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 116,
+   "text": "",
+   "words": [
+    "They said",
+    "If",
+    "not",
+    "you desist",
+    "O Nuh",
+    "Surely you will be",
+    "of",
+    "those who are stoned"
+   ]
+  },
+  {
+   "ayah": 117,
+   "text": "",
+   "words": [
+    "He said",
+    "My Lord",
+    "Indeed",
+    "my people",
+    "have denied me"
+   ]
+  },
+  {
+   "ayah": 118,
+   "text": "",
+   "words": [
+    "So judge",
+    "between me",
+    "and between them",
+    "(with decisive) judgment",
+    "and save me",
+    "and who",
+    "(are) with me",
+    "of",
+    "the believers"
+   ]
+  },
+  {
+   "ayah": 119,
+   "text": "",
+   "words": [
+    "So We saved him",
+    "and who",
+    "(were) with him",
+    "in",
+    "the ship",
+    "laden"
+   ]
+  },
+  {
+   "ayah": 120,
+   "text": "",
+   "words": [
+    "Then",
+    "We drowned",
+    "thereafter",
+    "the remaining ones"
+   ]
+  },
+  {
+   "ayah": 121,
+   "text": "",
+   "words": [
+    "Indeed",
+    "in",
+    "that",
+    "surely, (is) a sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 122,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely, He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 123,
+   "text": "",
+   "words": [
+    "Denied",
+    "(the people) of Aad",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 124,
+   "text": "",
+   "words": [
+    "When",
+    "said",
+    "to them",
+    "their brother",
+    "Hud",
+    "Will not",
+    "you fear (Allah)"
+   ]
+  },
+  {
+   "ayah": 125,
+   "text": "",
+   "words": [
+    "Indeed, I am",
+    "to you",
+    "a Messenger",
+    "trustworthy"
+   ]
+  },
+  {
+   "ayah": 126,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 127,
+   "text": "",
+   "words": [
+    "And not",
+    "I ask you",
+    "for it",
+    "any",
+    "payment",
+    "Not",
+    "(is) my payment",
+    "except",
+    "from",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 128,
+   "text": "",
+   "words": [
+    "Do you construct",
+    "on every",
+    "elevation",
+    "a sign",
+    "amusing yourselves"
+   ]
+  },
+  {
+   "ayah": 129,
+   "text": "",
+   "words": [
+    "And take for yourselves",
+    "strongholds",
+    "that you may",
+    "live forever"
+   ]
+  },
+  {
+   "ayah": 130,
+   "text": "",
+   "words": [
+    "And when",
+    "you seize",
+    "you seize",
+    "(as) tyrants"
+   ]
+  },
+  {
+   "ayah": 131,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 132,
+   "text": "",
+   "words": [
+    "And fear",
+    "the One Who",
+    "has aided you",
+    "with what",
+    "you know"
+   ]
+  },
+  {
+   "ayah": 133,
+   "text": "",
+   "words": [
+    "He has aided you",
+    "with cattle",
+    "and children"
+   ]
+  },
+  {
+   "ayah": 134,
+   "text": "",
+   "words": [
+    "And gardens",
+    "and springs"
+   ]
+  },
+  {
+   "ayah": 135,
+   "text": "",
+   "words": [
+    "Indeed, I",
+    "[I] fear",
+    "for you",
+    "(the) punishment",
+    "(of) a Day",
+    "Great"
+   ]
+  },
+  {
+   "ayah": 136,
+   "text": "",
+   "words": [
+    "They said",
+    "(It is) same",
+    "to us",
+    "whether you advise",
+    "or",
+    "not",
+    "you are",
+    "of",
+    "the advisors"
+   ]
+  },
+  {
+   "ayah": 137,
+   "text": "",
+   "words": [
+    "Not",
+    "(is) this",
+    "but",
+    "(the) custom",
+    "(of) the former (people)"
+   ]
+  },
+  {
+   "ayah": 138,
+   "text": "",
+   "words": [
+    "And not",
+    "we",
+    "(are) the ones to be punished"
+   ]
+  },
+  {
+   "ayah": 139,
+   "text": "",
+   "words": [
+    "So they denied him",
+    "then We destroyed them",
+    "Indeed",
+    "in",
+    "that",
+    "surely, is a sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 140,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely, He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 141,
+   "text": "",
+   "words": [
+    "Denied",
+    "Thamud",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 142,
+   "text": "",
+   "words": [
+    "When",
+    "said",
+    "to them",
+    "their brother",
+    "Salih",
+    "Will not",
+    "you fear (Allah)"
+   ]
+  },
+  {
+   "ayah": 143,
+   "text": "",
+   "words": [
+    "Indeed, I am",
+    "to you",
+    "a Messenger",
+    "trustworthy"
+   ]
+  },
+  {
+   "ayah": 144,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 145,
+   "text": "",
+   "words": [
+    "And not",
+    "I ask you",
+    "for it",
+    "any",
+    "payment",
+    "Not",
+    "(is) my payment",
+    "except",
+    "from",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 146,
+   "text": "",
+   "words": [
+    "Will you be left",
+    "in",
+    "what",
+    "(is) here",
+    "secure"
+   ]
+  },
+  {
+   "ayah": 147,
+   "text": "",
+   "words": [
+    "In",
+    "gardens",
+    "and springs"
+   ]
+  },
+  {
+   "ayah": 148,
+   "text": "",
+   "words": [
+    "And cornfields",
+    "and date-palms",
+    "its spadix",
+    "soft"
+   ]
+  },
+  {
+   "ayah": 149,
+   "text": "",
+   "words": [
+    "And you carve",
+    "of",
+    "the mountains",
+    "houses",
+    "skillfully"
+   ]
+  },
+  {
+   "ayah": 150,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 151,
+   "text": "",
+   "words": [
+    "And (do) not",
+    "obey",
+    "(the) command",
+    "(of) the transgressors"
+   ]
+  },
+  {
+   "ayah": 152,
+   "text": "",
+   "words": [
+    "Those who",
+    "spread corruption",
+    "in",
+    "the earth",
+    "and (do) not",
+    "reform"
+   ]
+  },
+  {
+   "ayah": 153,
+   "text": "",
+   "words": [
+    "They said",
+    "Only",
+    "you",
+    "(are) of",
+    "those bewitched"
+   ]
+  },
+  {
+   "ayah": 154,
+   "text": "",
+   "words": [
+    "Not",
+    "you",
+    "(are) except",
+    "a man",
+    "like us",
+    "so bring",
+    "a sign",
+    "if",
+    "you",
+    "(are) of",
+    "the truthful"
+   ]
+  },
+  {
+   "ayah": 155,
+   "text": "",
+   "words": [
+    "He said",
+    "This",
+    "(is) a she-camel",
+    "For her",
+    "(is a share of) drink",
+    "and for you",
+    "(is a share of) drink",
+    "(on) a day",
+    "known"
+   ]
+  },
+  {
+   "ayah": 156,
+   "text": "",
+   "words": [
+    "And (do) not",
+    "touch her",
+    "with harm",
+    "lest seize you",
+    "(the) punishment",
+    "(of) a Day",
+    "Great"
+   ]
+  },
+  {
+   "ayah": 157,
+   "text": "",
+   "words": [
+    "But they hamstrung her",
+    "then they became",
+    "regretful"
+   ]
+  },
+  {
+   "ayah": 158,
+   "text": "",
+   "words": [
+    "So seized them",
+    "the punishment",
+    "Indeed",
+    "in",
+    "that",
+    "surely is a sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 159,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 160,
+   "text": "",
+   "words": [
+    "Denied",
+    "(the) people",
+    "(of) Lut",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 161,
+   "text": "",
+   "words": [
+    "When",
+    "said",
+    "to them",
+    "their brother",
+    "Lut",
+    "Will not",
+    "you fear (Allah)"
+   ]
+  },
+  {
+   "ayah": 162,
+   "text": "",
+   "words": [
+    "Indeed, I am",
+    "to you",
+    "a Messenger",
+    "trustworthy"
+   ]
+  },
+  {
+   "ayah": 163,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 164,
+   "text": "",
+   "words": [
+    "And not",
+    "I ask you",
+    "for it",
+    "any",
+    "payment",
+    "Not",
+    "(is) my payment",
+    "except",
+    "from",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 165,
+   "text": "",
+   "words": [
+    "Do you approach",
+    "the males",
+    "among",
+    "the worlds"
+   ]
+  },
+  {
+   "ayah": 166,
+   "text": "",
+   "words": [
+    "And you leave",
+    "what",
+    "created",
+    "for you",
+    "your Lord",
+    "of",
+    "your mates",
+    "Nay",
+    "you",
+    "(are) a people",
+    "transgressing"
+   ]
+  },
+  {
+   "ayah": 167,
+   "text": "",
+   "words": [
+    "They said",
+    "If",
+    "not",
+    "you desist",
+    "O Lut",
+    "Surely, you will be",
+    "of",
+    "the ones driven out"
+   ]
+  },
+  {
+   "ayah": 168,
+   "text": "",
+   "words": [
+    "He said",
+    "Indeed, I am",
+    "(of) your deed",
+    "of",
+    "those who detest"
+   ]
+  },
+  {
+   "ayah": 169,
+   "text": "",
+   "words": [
+    "My Lord",
+    "Save me",
+    "and my family",
+    "from what",
+    "they do"
+   ]
+  },
+  {
+   "ayah": 170,
+   "text": "",
+   "words": [
+    "So We saved him",
+    "and his family",
+    "all"
+   ]
+  },
+  {
+   "ayah": 171,
+   "text": "",
+   "words": [
+    "Except",
+    "an old woman",
+    "(was) among",
+    "those who remained behind"
+   ]
+  },
+  {
+   "ayah": 172,
+   "text": "",
+   "words": [
+    "Then",
+    "We destroyed",
+    "the others"
+   ]
+  },
+  {
+   "ayah": 173,
+   "text": "",
+   "words": [
+    "And We rained",
+    "upon them",
+    "a rain",
+    "and evil was",
+    "(was) the rain",
+    "(on) those who were warned"
+   ]
+  },
+  {
+   "ayah": 174,
+   "text": "",
+   "words": [
+    "Indeed",
+    "in",
+    "that",
+    "surely is a sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 175,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely, He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 176,
+   "text": "",
+   "words": [
+    "Denied",
+    "(the) companions",
+    "(of the) Wood",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 177,
+   "text": "",
+   "words": [
+    "When",
+    "said",
+    "to them",
+    "Shuaib",
+    "Will not",
+    "you fear (Allah)"
+   ]
+  },
+  {
+   "ayah": 178,
+   "text": "",
+   "words": [
+    "Indeed, I am",
+    "to you",
+    "a Messenger",
+    "trustworthy"
+   ]
+  },
+  {
+   "ayah": 179,
+   "text": "",
+   "words": [
+    "So fear",
+    "Allah",
+    "and obey me"
+   ]
+  },
+  {
+   "ayah": 180,
+   "text": "",
+   "words": [
+    "And not",
+    "I ask (of) you",
+    "for it",
+    "any",
+    "payment",
+    "Not",
+    "(is) my payment",
+    "except",
+    "from",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 182,
+   "text": "",
+   "words": [
+    "And weigh",
+    "with a balance",
+    "[the] even"
+   ]
+  },
+  {
+   "ayah": 183,
+   "text": "",
+   "words": [
+    "And (do) not",
+    "deprive",
+    "people",
+    "(of) their things",
+    "and (do) not",
+    "commit evil",
+    "in",
+    "the earth",
+    "spreading corruption"
+   ]
+  },
+  {
+   "ayah": 184,
+   "text": "",
+   "words": [
+    "And fear",
+    "the One Who",
+    "created you",
+    "and the generations",
+    "the former"
+   ]
+  },
+  {
+   "ayah": 185,
+   "text": "",
+   "words": [
+    "They said",
+    "Only",
+    "you",
+    "(are) of",
+    "those bewitched"
+   ]
+  },
+  {
+   "ayah": 186,
+   "text": "",
+   "words": [
+    "And not",
+    "you",
+    "(are) except",
+    "a man",
+    "like us",
+    "and indeed",
+    "we think you",
+    "surely (are) of",
+    "the liars"
+   ]
+  },
+  {
+   "ayah": 187,
+   "text": "",
+   "words": [
+    "Then cause to fall",
+    "upon us",
+    "fragments",
+    "of",
+    "the sky",
+    "if",
+    "you are",
+    "of",
+    "the truthful"
+   ]
+  },
+  {
+   "ayah": 188,
+   "text": "",
+   "words": [
+    "He said",
+    "My Lord",
+    "knows best",
+    "of what",
+    "you do"
+   ]
+  },
+  {
+   "ayah": 189,
+   "text": "",
+   "words": [
+    "But they denied him",
+    "so seized them",
+    "(the) punishment",
+    "(of the) day",
+    "(of) the shadow",
+    "Indeed, it",
+    "was",
+    "(the) punishment",
+    "(of) a Day",
+    "Great"
+   ]
+  },
+  {
+   "ayah": 190,
+   "text": "",
+   "words": [
+    "Indeed",
+    "in",
+    "that",
+    "surely, is a sign",
+    "but not",
+    "are",
+    "most of them",
+    "believers"
+   ]
+  },
+  {
+   "ayah": 191,
+   "text": "",
+   "words": [
+    "And indeed",
+    "your Lord",
+    "surely, He",
+    "(is) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 192,
+   "text": "",
+   "words": [
+    "And indeed, it",
+    "surely, is a Revelation",
+    "(of the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 193,
+   "text": "",
+   "words": [
+    "Has brought it down",
+    "Has brought it down",
+    "the Spirit",
+    "[the] Trustworthy"
+   ]
+  },
+  {
+   "ayah": 194,
+   "text": "",
+   "words": [
+    "Upon",
+    "your heart",
+    "that you may be",
+    "of",
+    "the warners"
+   ]
+  },
+  {
+   "ayah": 195,
+   "text": "",
+   "words": [
+    "In language",
+    "Arabic",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 196,
+   "text": "",
+   "words": [
+    "And indeed, it",
+    "surely, (is) in",
+    "(the) Scriptures",
+    "(of) the former (people)"
+   ]
+  },
+  {
+   "ayah": 197,
+   "text": "",
+   "words": [
+    "Is it not",
+    "Is it not",
+    "to them",
+    "a sign",
+    "that",
+    "know it",
+    "(the) scholars",
+    "(of the) Children",
+    "(of) Israel"
+   ]
+  },
+  {
+   "ayah": 198,
+   "text": "",
+   "words": [
+    "And if",
+    "We (had) revealed it",
+    "to",
+    "any",
+    "(of) the non-Arabs"
+   ]
+  },
+  {
+   "ayah": 199,
+   "text": "",
+   "words": [
+    "And he (had) recited it",
+    "to them",
+    "not",
+    "they would",
+    "in it",
+    "(be) believers"
+   ]
+  },
+  {
+   "ayah": 200,
+   "text": "",
+   "words": [
+    "Thus",
+    "We have inserted it",
+    "into",
+    "(the) hearts",
+    "(of) the criminals"
+   ]
+  },
+  {
+   "ayah": 201,
+   "text": "",
+   "words": [
+    "Not",
+    "they will believe",
+    "in it",
+    "until",
+    "they see",
+    "the punishment",
+    "[the] painful"
+   ]
+  },
+  {
+   "ayah": 202,
+   "text": "",
+   "words": [
+    "And it will come to them",
+    "suddenly",
+    "while they",
+    "(do) not",
+    "perceive"
+   ]
+  },
+  {
+   "ayah": 203,
+   "text": "",
+   "words": [
+    "Then they will say",
+    "Are",
+    "we",
+    "(to be) reprieved"
+   ]
+  },
+  {
+   "ayah": 204,
+   "text": "",
+   "words": [
+    "So is it for Our punishment",
+    "they wish to hasten"
+   ]
+  },
+  {
+   "ayah": 205,
+   "text": "",
+   "words": [
+    "Then have you seen",
+    "if",
+    "We let them enjoy",
+    "(for) years"
+   ]
+  },
+  {
+   "ayah": 206,
+   "text": "",
+   "words": [
+    "Then",
+    "comes to them",
+    "what",
+    "they were",
+    "promised"
+   ]
+  },
+  {
+   "ayah": 207,
+   "text": "",
+   "words": [
+    "Not",
+    "(will) avail",
+    "them",
+    "what",
+    "enjoyment they were given",
+    "enjoyment they were given"
+   ]
+  },
+  {
+   "ayah": 208,
+   "text": "",
+   "words": [
+    "And not",
+    "We destroyed",
+    "any",
+    "town",
+    "but",
+    "it had",
+    "warners"
+   ]
+  },
+  {
+   "ayah": 209,
+   "text": "",
+   "words": [
+    "(To) remind",
+    "and not",
+    "We are",
+    "unjust"
+   ]
+  },
+  {
+   "ayah": 210,
+   "text": "",
+   "words": [
+    "And not",
+    "have brought it down",
+    "have brought it down",
+    "the devils"
+   ]
+  },
+  {
+   "ayah": 211,
+   "text": "",
+   "words": [
+    "And not",
+    "(it) suits",
+    "[for] them",
+    "and not",
+    "they are able"
+   ]
+  },
+  {
+   "ayah": 212,
+   "text": "",
+   "words": [
+    "Indeed, they",
+    "from",
+    "the hearing",
+    "(are) surely banished"
+   ]
+  },
+  {
+   "ayah": 213,
+   "text": "",
+   "words": [
+    "So (do) not",
+    "invoke",
+    "with",
+    "Allah",
+    "god",
+    "another",
+    "lest you be",
+    "of",
+    "those punished"
+   ]
+  },
+  {
+   "ayah": 214,
+   "text": "",
+   "words": [
+    "And warn",
+    "your kindred",
+    "[the] closest"
+   ]
+  },
+  {
+   "ayah": 215,
+   "text": "",
+   "words": [
+    "And lower",
+    "your wing",
+    "to (those) who",
+    "follow you",
+    "of",
+    "the believers"
+   ]
+  },
+  {
+   "ayah": 216,
+   "text": "",
+   "words": [
+    "Then if",
+    "they disobey you",
+    "then say",
+    "Indeed, I am",
+    "innocent",
+    "of what",
+    "you do"
+   ]
+  },
+  {
+   "ayah": 217,
+   "text": "",
+   "words": [
+    "And put (your) trust",
+    "in",
+    "the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 218,
+   "text": "",
+   "words": [
+    "The One Who",
+    "sees you",
+    "when",
+    "you stand up"
+   ]
+  },
+  {
+   "ayah": 219,
+   "text": "",
+   "words": [
+    "And your movements",
+    "among",
+    "those who prostrate"
+   ]
+  },
+  {
+   "ayah": 220,
+   "text": "",
+   "words": [
+    "Indeed, He",
+    "[He]",
+    "(is) the All-Hearer",
+    "the All-Knower"
+   ]
+  },
+  {
+   "ayah": 221,
+   "text": "",
+   "words": [
+    "Shall",
+    "I inform you",
+    "upon",
+    "whom",
+    "descend",
+    "the devils"
+   ]
+  },
+  {
+   "ayah": 222,
+   "text": "",
+   "words": [
+    "They descend",
+    "upon",
+    "every",
+    "liar",
+    "sinful"
+   ]
+  },
+  {
+   "ayah": 223,
+   "text": "",
+   "words": [
+    "They pass on",
+    "(what is) heard",
+    "and most of them",
+    "(are) liars"
+   ]
+  },
+  {
+   "ayah": 224,
+   "text": "",
+   "words": [
+    "And the poets ",
+    "follow them",
+    "the deviators"
+   ]
+  },
+  {
+   "ayah": 225,
+   "text": "",
+   "words": [
+    "Do not",
+    "you see",
+    "that they",
+    "in",
+    "every",
+    "valley",
+    "[they] roam"
+   ]
+  },
+  {
+   "ayah": 226,
+   "text": "",
+   "words": [
+    "And that they",
+    "say",
+    "what",
+    "not",
+    "they do"
+   ]
+  },
+  {
+   "ayah": 227,
+   "text": "",
+   "words": [
+    "Except",
+    "those who",
+    "believe",
+    "and do",
+    "righteous deeds",
+    "and remember",
+    "Allah",
+    "much",
+    "and defend themselves",
+    "after",
+    "after",
+    "after",
+    "they were wronged",
+    "And will come to know",
+    "those who",
+    "have wronged",
+    "(to) what",
+    "return",
+    "they will return"
+   ]
+  }
+ ]
+}

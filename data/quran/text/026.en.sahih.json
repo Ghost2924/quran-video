@@ -1,0 +1,919 @@
+{
+ "surah": 26,
+ "edition": "en.sahih",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/surah/26/editions/quran-uthmani,en.sahih",
+  "fetchedAt": "2026-10-21T17:44:30.167Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "Ta, Seen, Meem."
+  },
+  {
+   "ayah": 2,
+   "text": "These are the verses of the clear Book."
+  },
+  {
+   "ayah": 3,
+   "text": "Perhaps, [O Muhammad], you would kill yourself with grief that they will not be believers."
+  },
+  {
+   "ayah": 4,
+   "text": "If We willed, We could send down to them from the sky a sign for which their necks would remain humbled."
+  },
+  {
+   "ayah": 5,
+   "text": "And no revelation comes to them anew from the Most Merciful except that they turn away from it."
+  },
+  {
+   "ayah": 6,
+   "text": "For they have already denied, but there will come to them the news of that which they used to ridicule."
+  },
+  {
+   "ayah": 7,
+   "text": "Did they not look at the earth - how much We have produced therein from every noble kind?"
+  },
+  {
+   "ayah": 8,
+   "text": "Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 9,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 10,
+   "text": "And [mention] when your Lord called Moses, [saying], \"Go to the wrongdoing people -"
+  },
+  {
+   "ayah": 11,
+   "text": "The people of Pharaoh. Will they not fear Allah?\""
+  },
+  {
+   "ayah": 12,
+   "text": "He said, \"My Lord, indeed I fear that they will deny me"
+  },
+  {
+   "ayah": 13,
+   "text": "And that my breast will tighten and my tongue will not be fluent, so send for Aaron."
+  },
+  {
+   "ayah": 14,
+   "text": "And they have upon me a [claim due to] sin, so I fear that they will kill me.\""
+  },
+  {
+   "ayah": 15,
+   "text": "[Allah] said, \"No. Go both of you with Our signs; indeed, We are with you, listening."
+  },
+  {
+   "ayah": 16,
+   "text": "Go to Pharaoh and say, 'We are the messengers of the Lord of the worlds,"
+  },
+  {
+   "ayah": 17,
+   "text": "[Commanded to say], \"Send with us the Children of Israel.\"'\""
+  },
+  {
+   "ayah": 18,
+   "text": "[Pharaoh] said, \"Did we not raise you among us as a child, and you remained among us for years of your life?"
+  },
+  {
+   "ayah": 19,
+   "text": "And [then] you did your deed which you did, and you were of the ungrateful.\""
+  },
+  {
+   "ayah": 20,
+   "text": "[Moses] said, \"I did it, then, while I was of those astray."
+  },
+  {
+   "ayah": 21,
+   "text": "So I fled from you when I feared you. Then my Lord granted me wisdom and prophethood and appointed me [as one] of the messengers."
+  },
+  {
+   "ayah": 22,
+   "text": "And is this a favor of which you remind me - that you have enslaved the Children of Israel?\""
+  },
+  {
+   "ayah": 23,
+   "text": "Said Pharaoh, \"And what is the Lord of the worlds?\""
+  },
+  {
+   "ayah": 24,
+   "text": "[Moses] said, \"The Lord of the heavens and earth and that between them, if you should be convinced.\""
+  },
+  {
+   "ayah": 25,
+   "text": "[Pharaoh] said to those around him, \"Do you not hear?\""
+  },
+  {
+   "ayah": 26,
+   "text": "[Moses] said, \"Your Lord and the Lord of your first forefathers.\""
+  },
+  {
+   "ayah": 27,
+   "text": "[Pharaoh] said, \"Indeed, your 'messenger' who has been sent to you is mad.\""
+  },
+  {
+   "ayah": 28,
+   "text": "[Moses] said, \"Lord of the east and the west and that between them, if you were to reason.\""
+  },
+  {
+   "ayah": 29,
+   "text": "[Pharaoh] said, \"If you take a god other than me, I will surely place you among those imprisoned.\""
+  },
+  {
+   "ayah": 30,
+   "text": "[Moses] said, \"Even if I brought you proof manifest?\""
+  },
+  {
+   "ayah": 31,
+   "text": "[Pharaoh] said, \"Then bring it, if you should be of the truthful.\""
+  },
+  {
+   "ayah": 32,
+   "text": "So [Moses] threw his staff, and suddenly it was a serpent manifest."
+  },
+  {
+   "ayah": 33,
+   "text": "And he drew out his hand; thereupon it was white for the observers."
+  },
+  {
+   "ayah": 34,
+   "text": "[Pharaoh] said to the eminent ones around him, \"Indeed, this is a learned magician."
+  },
+  {
+   "ayah": 35,
+   "text": "He wants to drive you out of your land by his magic, so what do you advise?\""
+  },
+  {
+   "ayah": 36,
+   "text": "They said, \"Postpone [the matter of] him and his brother and send among the cities gatherers"
+  },
+  {
+   "ayah": 37,
+   "text": "Who will bring you every learned, skilled magician.\""
+  },
+  {
+   "ayah": 38,
+   "text": "So the magicians were assembled for the appointment of a well-known day."
+  },
+  {
+   "ayah": 39,
+   "text": "And it was said to the people, \"Will you congregate"
+  },
+  {
+   "ayah": 40,
+   "text": "That we might follow the magicians if they are the predominant?\""
+  },
+  {
+   "ayah": 41,
+   "text": "And when the magicians arrived, they said to Pharaoh, \"Is there indeed for us a reward if we are the predominant?\""
+  },
+  {
+   "ayah": 42,
+   "text": "He said, \"Yes, and indeed, you will then be of those near [to me].\""
+  },
+  {
+   "ayah": 43,
+   "text": "Moses said to them, \"Throw whatever you will throw.\""
+  },
+  {
+   "ayah": 44,
+   "text": "So they threw their ropes and their staffs and said, \"By the might of Pharaoh, indeed it is we who are predominant.\""
+  },
+  {
+   "ayah": 45,
+   "text": "Then Moses threw his staff, and at once it devoured what they falsified."
+  },
+  {
+   "ayah": 46,
+   "text": "So the magicians fell down in prostration [to Allah]."
+  },
+  {
+   "ayah": 47,
+   "text": "They said, \"We have believed in the Lord of the worlds,"
+  },
+  {
+   "ayah": 48,
+   "text": "The Lord of Moses and Aaron.\""
+  },
+  {
+   "ayah": 49,
+   "text": "[Pharaoh] said, \"You believed Moses before I gave you permission. Indeed, he is your leader who has taught you magic, but you are going to know. I will surely cut off your hands and your feet on opposite sides, and I will surely crucify you all.\""
+  },
+  {
+   "ayah": 50,
+   "text": "They said, \"No harm. Indeed, to our Lord we will return."
+  },
+  {
+   "ayah": 51,
+   "text": "Indeed, we aspire that our Lord will forgive us our sins because we were the first of the believers.\""
+  },
+  {
+   "ayah": 52,
+   "text": "And We inspired to Moses, \"Travel by night with My servants; indeed, you will be pursued.\""
+  },
+  {
+   "ayah": 53,
+   "text": "Then Pharaoh sent among the cities gatherers"
+  },
+  {
+   "ayah": 54,
+   "text": "[And said], \"Indeed, those are but a small band,"
+  },
+  {
+   "ayah": 55,
+   "text": "And indeed, they are enraging us,"
+  },
+  {
+   "ayah": 56,
+   "text": "And indeed, we are a cautious society... \""
+  },
+  {
+   "ayah": 57,
+   "text": "So We removed them from gardens and springs"
+  },
+  {
+   "ayah": 58,
+   "text": "And treasures and honorable station -"
+  },
+  {
+   "ayah": 59,
+   "text": "Thus. And We caused to inherit it the Children of Israel."
+  },
+  {
+   "ayah": 60,
+   "text": "So they pursued them at sunrise."
+  },
+  {
+   "ayah": 61,
+   "text": "And when the two companies saw one another, the companions of Moses said, \"Indeed, we are to be overtaken!\""
+  },
+  {
+   "ayah": 62,
+   "text": "[Moses] said, \"No! Indeed, with me is my Lord; He will guide me.\""
+  },
+  {
+   "ayah": 63,
+   "text": "Then We inspired to Moses, \"Strike with your staff the sea,\" and it parted, and each portion was like a great towering mountain."
+  },
+  {
+   "ayah": 64,
+   "text": "And We advanced thereto the pursuers."
+  },
+  {
+   "ayah": 65,
+   "text": "And We saved Moses and those with him, all together."
+  },
+  {
+   "ayah": 66,
+   "text": "Then We drowned the others."
+  },
+  {
+   "ayah": 67,
+   "text": "Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 68,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 69,
+   "text": "And recite to them the news of Abraham,"
+  },
+  {
+   "ayah": 70,
+   "text": "When he said to his father and his people, \"What do you worship?\""
+  },
+  {
+   "ayah": 71,
+   "text": "They said, \"We worship idols and remain to them devoted.\""
+  },
+  {
+   "ayah": 72,
+   "text": "He said, \"Do they hear you when you supplicate?"
+  },
+  {
+   "ayah": 73,
+   "text": "Or do they benefit you, or do they harm?\""
+  },
+  {
+   "ayah": 74,
+   "text": "They said, \"But we found our fathers doing thus.\""
+  },
+  {
+   "ayah": 75,
+   "text": "He said, \"Then do you see what you have been worshipping,"
+  },
+  {
+   "ayah": 76,
+   "text": "You and your ancient forefathers?"
+  },
+  {
+   "ayah": 77,
+   "text": "Indeed, they are enemies to me, except the Lord of the worlds,"
+  },
+  {
+   "ayah": 78,
+   "text": "Who created me, and He [it is who] guides me."
+  },
+  {
+   "ayah": 79,
+   "text": "And it is He who feeds me and gives me drink."
+  },
+  {
+   "ayah": 80,
+   "text": "And when I am ill, it is He who cures me"
+  },
+  {
+   "ayah": 81,
+   "text": "And who will cause me to die and then bring me to life"
+  },
+  {
+   "ayah": 82,
+   "text": "And who I aspire that He will forgive me my sin on the Day of Recompense.\""
+  },
+  {
+   "ayah": 83,
+   "text": "[And he said], \"My Lord, grant me authority and join me with the righteous."
+  },
+  {
+   "ayah": 84,
+   "text": "And grant me a reputation of honor among later generations."
+  },
+  {
+   "ayah": 85,
+   "text": "And place me among the inheritors of the Garden of Pleasure."
+  },
+  {
+   "ayah": 86,
+   "text": "And forgive my father. Indeed, he has been of those astray."
+  },
+  {
+   "ayah": 87,
+   "text": "And do not disgrace me on the Day they are [all] resurrected -"
+  },
+  {
+   "ayah": 88,
+   "text": "The Day when there will not benefit [anyone] wealth or children"
+  },
+  {
+   "ayah": 89,
+   "text": "But only one who comes to Allah with a sound heart.\""
+  },
+  {
+   "ayah": 90,
+   "text": "And Paradise will be brought near [that Day] to the righteous."
+  },
+  {
+   "ayah": 91,
+   "text": "And Hellfire will be brought forth for the deviators,"
+  },
+  {
+   "ayah": 92,
+   "text": "And it will be said to them, \"Where are those you used to worship"
+  },
+  {
+   "ayah": 93,
+   "text": "Other than Allah? Can they help you or help themselves?\""
+  },
+  {
+   "ayah": 94,
+   "text": "So they will be overturned into Hellfire, they and the deviators"
+  },
+  {
+   "ayah": 95,
+   "text": "And the soldiers of Iblees, all together."
+  },
+  {
+   "ayah": 96,
+   "text": "They will say while they dispute therein,"
+  },
+  {
+   "ayah": 97,
+   "text": "\"By Allah, we were indeed in manifest error"
+  },
+  {
+   "ayah": 98,
+   "text": "When we equated you with the Lord of the worlds."
+  },
+  {
+   "ayah": 99,
+   "text": "And no one misguided us except the criminals."
+  },
+  {
+   "ayah": 100,
+   "text": "So now we have no intercessors"
+  },
+  {
+   "ayah": 101,
+   "text": "And not a devoted friend."
+  },
+  {
+   "ayah": 102,
+   "text": "Then if we only had a return [to the world] and could be of the believers... \""
+  },
+  {
+   "ayah": 103,
+   "text": "Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 104,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 105,
+   "text": "The people of Noah denied the messengers"
+  },
+  {
+   "ayah": 106,
+   "text": "When their brother Noah said to them, \"Will you not fear Allah?"
+  },
+  {
+   "ayah": 107,
+   "text": "Indeed, I am to you a trustworthy messenger."
+  },
+  {
+   "ayah": 108,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 109,
+   "text": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+  },
+  {
+   "ayah": 110,
+   "text": "So fear Allah and obey me.\""
+  },
+  {
+   "ayah": 111,
+   "text": "They said, \"Should we believe you while you are followed by the lowest [class of people]?\""
+  },
+  {
+   "ayah": 112,
+   "text": "He said, \"And what is my knowledge of what they used to do?"
+  },
+  {
+   "ayah": 113,
+   "text": "Their account is only upon my Lord, if you [could] perceive."
+  },
+  {
+   "ayah": 114,
+   "text": "And I am not one to drive away the believers."
+  },
+  {
+   "ayah": 115,
+   "text": "I am only a clear warner.\""
+  },
+  {
+   "ayah": 116,
+   "text": "They said, \"If you do not desist, O Noah, you will surely be of those who are stoned.\""
+  },
+  {
+   "ayah": 117,
+   "text": "He said, \"My Lord, indeed my people have denied me."
+  },
+  {
+   "ayah": 118,
+   "text": "Then judge between me and them with decisive judgement and save me and those with me of the believers.\""
+  },
+  {
+   "ayah": 119,
+   "text": "So We saved him and those with him in the laden ship."
+  },
+  {
+   "ayah": 120,
+   "text": "Then We drowned thereafter the remaining ones."
+  },
+  {
+   "ayah": 121,
+   "text": "Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 122,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 123,
+   "text": "'Aad denied the messengers"
+  },
+  {
+   "ayah": 124,
+   "text": "When their brother Hud said to them, \"Will you not fear Allah?"
+  },
+  {
+   "ayah": 125,
+   "text": "Indeed, I am to you a trustworthy messenger."
+  },
+  {
+   "ayah": 126,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 127,
+   "text": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+  },
+  {
+   "ayah": 128,
+   "text": "Do you construct on every elevation a sign, amusing yourselves,"
+  },
+  {
+   "ayah": 129,
+   "text": "And take for yourselves palaces and fortresses that you might abide eternally?"
+  },
+  {
+   "ayah": 130,
+   "text": "And when you strike, you strike as tyrants."
+  },
+  {
+   "ayah": 131,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 132,
+   "text": "And fear He who provided you with that which you know,"
+  },
+  {
+   "ayah": 133,
+   "text": "Provided you with grazing livestock and children"
+  },
+  {
+   "ayah": 134,
+   "text": "And gardens and springs."
+  },
+  {
+   "ayah": 135,
+   "text": "Indeed, I fear for you the punishment of a terrible day.\""
+  },
+  {
+   "ayah": 136,
+   "text": "They said, \"It is all the same to us whether you advise or are not of the advisors."
+  },
+  {
+   "ayah": 137,
+   "text": "This is not but the custom of the former peoples,"
+  },
+  {
+   "ayah": 138,
+   "text": "And we are not to be punished.\""
+  },
+  {
+   "ayah": 139,
+   "text": "And they denied him, so We destroyed them. Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 140,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 141,
+   "text": "Thamud denied the messengers"
+  },
+  {
+   "ayah": 142,
+   "text": "When their brother Salih said to them, \"Will you not fear Allah?"
+  },
+  {
+   "ayah": 143,
+   "text": "Indeed, I am to you a trustworthy messenger."
+  },
+  {
+   "ayah": 144,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 145,
+   "text": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+  },
+  {
+   "ayah": 146,
+   "text": "Will you be left in what is here, secure [from death],"
+  },
+  {
+   "ayah": 147,
+   "text": "Within gardens and springs"
+  },
+  {
+   "ayah": 148,
+   "text": "And fields of crops and palm trees with softened fruit?"
+  },
+  {
+   "ayah": 149,
+   "text": "And you carve out of the mountains, homes, with skill."
+  },
+  {
+   "ayah": 150,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 151,
+   "text": "And do not obey the order of the transgressors,"
+  },
+  {
+   "ayah": 152,
+   "text": "Who cause corruption in the land and do not amend.\""
+  },
+  {
+   "ayah": 153,
+   "text": "They said, \"You are only of those affected by magic."
+  },
+  {
+   "ayah": 154,
+   "text": "You are but a man like ourselves, so bring a sign, if you should be of the truthful.\""
+  },
+  {
+   "ayah": 155,
+   "text": "He said, \"This is a she-camel. For her is a [time of] drink, and for you is a [time of] drink, [each] on a known day."
+  },
+  {
+   "ayah": 156,
+   "text": "And do not touch her with harm, lest you be seized by the punishment of a terrible day.\""
+  },
+  {
+   "ayah": 157,
+   "text": "But they hamstrung her and so became regretful."
+  },
+  {
+   "ayah": 158,
+   "text": "And the punishment seized them. Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 159,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 160,
+   "text": "The people of Lot denied the messengers"
+  },
+  {
+   "ayah": 161,
+   "text": "When their brother Lot said to them, \"Will you not fear Allah?"
+  },
+  {
+   "ayah": 162,
+   "text": "Indeed, I am to you a trustworthy messenger."
+  },
+  {
+   "ayah": 163,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 164,
+   "text": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+  },
+  {
+   "ayah": 165,
+   "text": "Do you approach males among the worlds"
+  },
+  {
+   "ayah": 166,
+   "text": "And leave what your Lord has created for you as mates? But you are a people transgressing.\""
+  },
+  {
+   "ayah": 167,
+   "text": "They said, \"If you do not desist, O Lot, you will surely be of those evicted.\""
+  },
+  {
+   "ayah": 168,
+   "text": "He said, \"Indeed, I am, toward your deed, of those who detest [it]."
+  },
+  {
+   "ayah": 169,
+   "text": "My Lord, save me and my family from [the consequence of] what they do.\""
+  },
+  {
+   "ayah": 170,
+   "text": "So We saved him and his family, all,"
+  },
+  {
+   "ayah": 171,
+   "text": "Except an old woman among those who remained behind."
+  },
+  {
+   "ayah": 172,
+   "text": "Then We destroyed the others."
+  },
+  {
+   "ayah": 173,
+   "text": "And We rained upon them a rain [of stones], and evil was the rain of those who were warned."
+  },
+  {
+   "ayah": 174,
+   "text": "Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 175,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 176,
+   "text": "The companions of the thicket denied the messengers"
+  },
+  {
+   "ayah": 177,
+   "text": "When Shu'ayb said to them, \"Will you not fear Allah?"
+  },
+  {
+   "ayah": 178,
+   "text": "Indeed, I am to you a trustworthy messenger."
+  },
+  {
+   "ayah": 179,
+   "text": "So fear Allah and obey me."
+  },
+  {
+   "ayah": 180,
+   "text": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+  },
+  {
+   "ayah": 181,
+   "text": "Give full measure and do not be of those who cause loss."
+  },
+  {
+   "ayah": 182,
+   "text": "And weigh with an even balance."
+  },
+  {
+   "ayah": 183,
+   "text": "And do not deprive people of their due and do not commit abuse on earth, spreading corruption."
+  },
+  {
+   "ayah": 184,
+   "text": "And fear He who created you and the former creation.\""
+  },
+  {
+   "ayah": 185,
+   "text": "They said, \"You are only of those affected by magic."
+  },
+  {
+   "ayah": 186,
+   "text": "You are but a man like ourselves, and indeed, we think you are among the liars."
+  },
+  {
+   "ayah": 187,
+   "text": "So cause to fall upon us fragments of the sky, if you should be of the truthful.\""
+  },
+  {
+   "ayah": 188,
+   "text": "He said, \"My Lord is most knowing of what you do.\""
+  },
+  {
+   "ayah": 189,
+   "text": "And they denied him, so the punishment of the day of the black cloud seized them. Indeed, it was the punishment of a terrible day."
+  },
+  {
+   "ayah": 190,
+   "text": "Indeed in that is a sign, but most of them were not to be believers."
+  },
+  {
+   "ayah": 191,
+   "text": "And indeed, your Lord - He is the Exalted in Might, the Merciful."
+  },
+  {
+   "ayah": 192,
+   "text": "And indeed, the Qur'an is the revelation of the Lord of the worlds."
+  },
+  {
+   "ayah": 193,
+   "text": "The Trustworthy Spirit has brought it down"
+  },
+  {
+   "ayah": 194,
+   "text": "Upon your heart, [O Muhammad] - that you may be of the warners -"
+  },
+  {
+   "ayah": 195,
+   "text": "In a clear Arabic language."
+  },
+  {
+   "ayah": 196,
+   "text": "And indeed, it is [mentioned] in the scriptures of former peoples."
+  },
+  {
+   "ayah": 197,
+   "text": "And has it not been a sign to them that it is recognized by the scholars of the Children of Israel?"
+  },
+  {
+   "ayah": 198,
+   "text": "And even if We had revealed it to one among the foreigners"
+  },
+  {
+   "ayah": 199,
+   "text": "And he had recited it to them [perfectly], they would [still] not have been believers in it."
+  },
+  {
+   "ayah": 200,
+   "text": "Thus have We inserted disbelief into the hearts of the criminals."
+  },
+  {
+   "ayah": 201,
+   "text": "They will not believe in it until they see the painful punishment."
+  },
+  {
+   "ayah": 202,
+   "text": "And it will come to them suddenly while they perceive [it] not."
+  },
+  {
+   "ayah": 203,
+   "text": "And they will say, \"May we be reprieved?\""
+  },
+  {
+   "ayah": 204,
+   "text": "So for Our punishment are they impatient?"
+  },
+  {
+   "ayah": 205,
+   "text": "Then have you considered if We gave them enjoyment for years"
+  },
+  {
+   "ayah": 206,
+   "text": "And then there came to them that which they were promised?"
+  },
+  {
+   "ayah": 207,
+   "text": "They would not be availed by the enjoyment with which they were provided."
+  },
+  {
+   "ayah": 208,
+   "text": "And We did not destroy any city except that it had warners"
+  },
+  {
+   "ayah": 209,
+   "text": "As a reminder; and never have We been unjust."
+  },
+  {
+   "ayah": 210,
+   "text": "And the devils have not brought the revelation down."
+  },
+  {
+   "ayah": 211,
+   "text": "It is not allowable for them, nor would they be able."
+  },
+  {
+   "ayah": 212,
+   "text": "Indeed they, from [its] hearing, are removed."
+  },
+  {
+   "ayah": 213,
+   "text": "So do not invoke with Allah another deity and [thus] be among the punished."
+  },
+  {
+   "ayah": 214,
+   "text": "And warn, [O Muhammad], your closest kindred."
+  },
+  {
+   "ayah": 215,
+   "text": "And lower your wing to those who follow you of the believers."
+  },
+  {
+   "ayah": 216,
+   "text": "And if they disobey you, then say, \"Indeed, I am disassociated from what you are doing.\""
+  },
+  {
+   "ayah": 217,
+   "text": "And rely upon the Exalted in Might, the Merciful,"
+  },
+  {
+   "ayah": 218,
+   "text": "Who sees you when you arise"
+  },
+  {
+   "ayah": 219,
+   "text": "And your movement among those who prostrate."
+  },
+  {
+   "ayah": 220,
+   "text": "Indeed, He is the Hearing, the Knowing."
+  },
+  {
+   "ayah": 221,
+   "text": "Shall I inform you upon whom the devils descend?"
+  },
+  {
+   "ayah": 222,
+   "text": "They descend upon every sinful liar."
+  },
+  {
+   "ayah": 223,
+   "text": "They pass on what is heard, and most of them are liars."
+  },
+  {
+   "ayah": 224,
+   "text": "And the poets - [only] the deviators follow them;"
+  },
+  {
+   "ayah": 225,
+   "text": "Do you not see that in every valley they roam"
+  },
+  {
+   "ayah": 226,
+   "text": "And that they say what they do not do? -"
+  },
+  {
+   "ayah": 227,
+   "text": "Except those [poets] who believe and do righteous deeds and remember Allah often and defend [the Muslims] after they were wronged. And those who have wronged are going to know to what [kind of] return they will be returned."
+  }
+ ]
+}

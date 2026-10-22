@@ -1,0 +1,24 @@
+{
+ "surah": 103,
+ "edition": "quran-uthmani",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+  "fetchedAt": "2026-10-20T05:47:51.462Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "وَٱلْعَصْرِ"
+  },
+  {
+   "ayah": 2,
+   "text": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ"
+  },
+  {
+   "ayah": 3,
+   "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ"
+  }
+ ],
+ "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+}

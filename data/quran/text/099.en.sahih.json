@@ -1,0 +1,43 @@
+{
+ "surah": 99,
+ "edition": "en.sahih",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/surah/99/editions/quran-uthmani,en.sahih",
+  "fetchedAt": "2026-10-20T17:48:06.520Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "When the earth is shaken with its [final] earthquake"
+  },
+  {
+   "ayah": 2,
+   "text": "And the earth discharges its burdens"
+  },
+  {
+   "ayah": 3,
+   "text": "And man says, \"What is [wrong] with it?\" -"
+  },
+  {
+   "ayah": 4,
+   "text": "That Day, it will report its news"
+  },
+  {
+   "ayah": 5,
+   "text": "Because your Lord has commanded it."
+  },
+  {
+   "ayah": 6,
+   "text": "That Day, the people will depart separated [into categories] to be shown [the result of] their deeds."
+  },
+  {
+   "ayah": 7,
+   "text": "So whoever does an atom's weight of good will see it,"
+  },
+  {
+   "ayah": 8,
+   "text": "And whoever does an atom's weight of evil will see it."
+  }
+ ]
+}

@@ -1,0 +1,1183 @@
+{
+ "surah": 36,
+ "edition": "wbw-en",
+ "source": {
+  "kind": "quran.com",
+  "location": "https://api.quran.com/api/v4/verses/by_chapter/36?words=true&word_fields=text_qpc_hafs&per_page=300",
+  "fetchedAt": "2026-10-20T07:32:14.503Z",
+  "note": "glosses: used to cut the translation, never shown"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "",
+   "words": [
+    "Ya Seen"
+   ]
+  },
+  {
+   "ayah": 2,
+   "text": "",
+   "words": [
+    "By the Quran",
+    "the Wise"
+   ]
+  },
+  {
+   "ayah": 3,
+   "text": "",
+   "words": [
+    "Indeed, you",
+    "(are) among",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 4,
+   "text": "",
+   "words": [
+    "On",
+    "a Path",
+    "Straight"
+   ]
+  },
+  {
+   "ayah": 5,
+   "text": "",
+   "words": [
+    "A revelation",
+    "(of) the All-Mighty",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 6,
+   "text": "",
+   "words": [
+    "That you may warn",
+    "a people",
+    "not",
+    "were warned",
+    "their forefathers",
+    "so they",
+    "(are) heedless"
+   ]
+  },
+  {
+   "ayah": 7,
+   "text": "",
+   "words": [
+    "Certainly",
+    "(has) proved true",
+    "the word",
+    "upon",
+    "most of them",
+    "so they",
+    "(do) not",
+    "believe"
+   ]
+  },
+  {
+   "ayah": 8,
+   "text": "",
+   "words": [
+    "Indeed, We",
+    "[We] have placed",
+    "on",
+    "their necks",
+    "iron collars",
+    "and they",
+    "(are up) to",
+    "the chins",
+    "so they",
+    "(are with) heads raised up"
+   ]
+  },
+  {
+   "ayah": 9,
+   "text": "",
+   "words": [
+    "And We have made",
+    "from",
+    "before/between",
+    "their hands/their front",
+    "a barrier",
+    "and from",
+    "behind them",
+    "a barrier",
+    "and We covered them",
+    "so they",
+    "(do) not",
+    "see"
+   ]
+  },
+  {
+   "ayah": 10,
+   "text": "",
+   "words": [
+    "And it (is) same",
+    "to them",
+    "whether you warn them",
+    "or",
+    "(do) not",
+    "warn them",
+    "not",
+    "they will believe"
+   ]
+  },
+  {
+   "ayah": 11,
+   "text": "",
+   "words": [
+    "Only",
+    "you (can) warn",
+    "(him) who",
+    "follows",
+    "the Reminder",
+    "and fears",
+    "the Most Gracious",
+    "in the unseen",
+    "So give him glad tidings",
+    "of forgiveness",
+    "and a reward",
+    "noble"
+   ]
+  },
+  {
+   "ayah": 12,
+   "text": "",
+   "words": [
+    "Indeed, We",
+    "[We]",
+    "[We] give life",
+    "(to) the dead",
+    "and We record",
+    "what",
+    "they have sent before",
+    "and their footprints",
+    "and every",
+    "thing",
+    "We have enumerated it",
+    "in",
+    "a Register",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 13,
+   "text": "",
+   "words": [
+    "And set forth",
+    "to them",
+    "an example",
+    "(of the) companions",
+    "(of) the city",
+    "when",
+    "came to it",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 14,
+   "text": "",
+   "words": [
+    "When",
+    "We sent",
+    "to them",
+    "two (Messengers)",
+    "but they denied both of them",
+    "so We strengthened them",
+    "with a third",
+    "and they said",
+    "Indeed, We",
+    "to you",
+    "(are) Messengers"
+   ]
+  },
+  {
+   "ayah": 15,
+   "text": "",
+   "words": [
+    "They said",
+    "Not",
+    "you",
+    "(are) but",
+    "human beings",
+    "like us",
+    "and not",
+    "has revealed",
+    "the Most Gracious",
+    "any",
+    "thing",
+    "Not",
+    "you",
+    "(are) but",
+    "lying"
+   ]
+  },
+  {
+   "ayah": 16,
+   "text": "",
+   "words": [
+    "They said",
+    "Our Lord",
+    "knows",
+    "that we",
+    "to you",
+    "(are) surely Messengers"
+   ]
+  },
+  {
+   "ayah": 17,
+   "text": "",
+   "words": [
+    "And not",
+    "(is) on us",
+    "except",
+    "the conveyance",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 18,
+   "text": "",
+   "words": [
+    "They said",
+    "Indeed, we",
+    "[we] see an evil omen",
+    "from you",
+    "If",
+    "not",
+    "you desist",
+    "surely, we will stone you",
+    "and surely will touch you",
+    "from us",
+    "a punishment",
+    "painful"
+   ]
+  },
+  {
+   "ayah": 19,
+   "text": "",
+   "words": [
+    "They said",
+    "Your evil omen",
+    "(be) with you",
+    "Is it because",
+    "you are admonished",
+    "Nay",
+    "you",
+    "(are) a people",
+    "transgressing"
+   ]
+  },
+  {
+   "ayah": 20,
+   "text": "",
+   "words": [
+    "And came",
+    "from",
+    "(the) farthest end",
+    "(of) the city",
+    "a man",
+    "running",
+    "He said",
+    "O my People",
+    "Follow",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 21,
+   "text": "",
+   "words": [
+    "Follow",
+    "(those) who",
+    "(do) not",
+    "ask (of) you",
+    "any payment",
+    "and they",
+    "(are) rightly guided"
+   ]
+  },
+  {
+   "ayah": 23,
+   "text": "",
+   "words": [
+    "Should I take",
+    "besides Him",
+    "besides Him",
+    "gods",
+    "If",
+    "intends for me",
+    "the Most Gracious",
+    "any harm",
+    "not",
+    "will avail",
+    "[from] me",
+    "their intercession",
+    "(in) anything",
+    "and not",
+    "they (can) save me"
+   ]
+  },
+  {
+   "ayah": 24,
+   "text": "",
+   "words": [
+    "Indeed, I",
+    "then",
+    "surely would be in",
+    "an error",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 25,
+   "text": "",
+   "words": [
+    "Indeed, I",
+    "[I] have believed",
+    "in your Lord",
+    "so listen to me"
+   ]
+  },
+  {
+   "ayah": 26,
+   "text": "",
+   "words": [
+    "It was said",
+    "Enter",
+    "Paradise",
+    "He said",
+    "I wish",
+    "my people",
+    "knew"
+   ]
+  },
+  {
+   "ayah": 27,
+   "text": "",
+   "words": [
+    "Of how",
+    "has forgiven",
+    "me",
+    "my Lord",
+    "and placed me",
+    "among",
+    "the honored ones"
+   ]
+  },
+  {
+   "ayah": 29,
+   "text": "",
+   "words": [
+    "Not",
+    "it was",
+    "but",
+    "a shout",
+    "one",
+    "then behold",
+    "They",
+    "(were) extinguished"
+   ]
+  },
+  {
+   "ayah": 30,
+   "text": "",
+   "words": [
+    "Alas",
+    "for",
+    "the servants",
+    "Not",
+    "came to them",
+    "any",
+    "Messenger",
+    "but",
+    "they did",
+    "mock at him",
+    "mock at him"
+   ]
+  },
+  {
+   "ayah": 31,
+   "text": "",
+   "words": [
+    "Do not",
+    "they see",
+    "how many",
+    "We destroyed",
+    "before them",
+    "of",
+    "the generations",
+    "That they",
+    "to them",
+    "will not return",
+    "will not return"
+   ]
+  },
+  {
+   "ayah": 32,
+   "text": "",
+   "words": [
+    "And surely",
+    "all",
+    "then",
+    "together",
+    "before Us",
+    "(will be) brought"
+   ]
+  },
+  {
+   "ayah": 33,
+   "text": "",
+   "words": [
+    "And a Sign",
+    "for them",
+    "(is) the earth",
+    "dead",
+    "We give it life",
+    "and We bring forth",
+    "from it",
+    "grain",
+    "and from it",
+    "they eat"
+   ]
+  },
+  {
+   "ayah": 34,
+   "text": "",
+   "words": [
+    "And We placed",
+    "therein",
+    "gardens",
+    "of",
+    "date-palms",
+    "and grapevines",
+    "and We caused to gush forth",
+    "in it",
+    "of",
+    "the springs"
+   ]
+  },
+  {
+   "ayah": 35,
+   "text": "",
+   "words": [
+    "That they may eat",
+    "of",
+    "its fruit",
+    "And not",
+    "made it",
+    "their hands",
+    "So will not",
+    "they be grateful"
+   ]
+  },
+  {
+   "ayah": 36,
+   "text": "",
+   "words": [
+    "Glory be",
+    "(to) the One Who",
+    "created",
+    "(in) pairs",
+    "all",
+    "of what",
+    "grows",
+    "the earth",
+    "and of",
+    "themselves",
+    "and of what",
+    "not",
+    "they know"
+   ]
+  },
+  {
+   "ayah": 37,
+   "text": "",
+   "words": [
+    "And a Sign",
+    "for them",
+    "(is) the night",
+    "We withdraw",
+    "from it",
+    "the day",
+    "Then behold",
+    "They",
+    "(are) those in darkness"
+   ]
+  },
+  {
+   "ayah": 38,
+   "text": "",
+   "words": [
+    "And the sun",
+    "runs",
+    "to a term appointed",
+    "for it",
+    "That",
+    "(is the) Decree",
+    "(of) the All-Mighty",
+    "the All-Knowing"
+   ]
+  },
+  {
+   "ayah": 39,
+   "text": "",
+   "words": [
+    "And the moon ",
+    "We have ordained for it",
+    "phases",
+    "until",
+    "it returns",
+    "like the date stalk",
+    "the old"
+   ]
+  },
+  {
+   "ayah": 40,
+   "text": "",
+   "words": [
+    "Not",
+    "the sun",
+    "is permitted",
+    "for it ",
+    "that",
+    "it overtakes",
+    "the moon",
+    "and not",
+    "the night",
+    "(can) outstrip",
+    "the day",
+    "but all",
+    "in",
+    "an orbit",
+    "they are floating"
+   ]
+  },
+  {
+   "ayah": 41,
+   "text": "",
+   "words": [
+    "And a Sign",
+    "for them",
+    "(is) that",
+    "We carried",
+    "their offspring",
+    "in",
+    "the ship",
+    "laden"
+   ]
+  },
+  {
+   "ayah": 42,
+   "text": "",
+   "words": [
+    "And We created",
+    "for them",
+    "from",
+    "(the) likes of it",
+    "what",
+    "they ride"
+   ]
+  },
+  {
+   "ayah": 43,
+   "text": "",
+   "words": [
+    "And if",
+    "We will",
+    "We could drown them",
+    "then not",
+    "(would be) a responder to a cry",
+    "for them",
+    "and not",
+    "they",
+    "would be saved"
+   ]
+  },
+  {
+   "ayah": 44,
+   "text": "",
+   "words": [
+    "Except",
+    "(by) Mercy",
+    "from Us",
+    "and provision",
+    "for",
+    "a time"
+   ]
+  },
+  {
+   "ayah": 45,
+   "text": "",
+   "words": [
+    "And when",
+    "it is said",
+    "to them",
+    "Fear",
+    "what",
+    "(is) before you",
+    "(is) before you",
+    "and what",
+    "(is) behind you",
+    "so that you may",
+    "receive mercy"
+   ]
+  },
+  {
+   "ayah": 46,
+   "text": "",
+   "words": [
+    "And not",
+    "comes to them",
+    "of",
+    "a Sign",
+    "from",
+    "(the) Signs",
+    "(of) their Lord",
+    "but",
+    "they",
+    "from it",
+    "turn away"
+   ]
+  },
+  {
+   "ayah": 47,
+   "text": "",
+   "words": [
+    "And when",
+    "it is said",
+    "to them",
+    "Spend",
+    "from what",
+    "(has) provided you",
+    "Allah",
+    "Said",
+    "those who",
+    "disbelieved",
+    "to those who",
+    "believed",
+    "Should we feed",
+    "whom",
+    "if",
+    "Allah willed ",
+    "Allah willed ",
+    "He would have fed him",
+    "Not",
+    "(are) you",
+    "except",
+    "in",
+    "an error",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 48,
+   "text": "",
+   "words": [
+    "And they say",
+    "When (is)",
+    "this",
+    "promise",
+    "if",
+    "you are",
+    "truthful"
+   ]
+  },
+  {
+   "ayah": 49,
+   "text": "",
+   "words": [
+    "Not",
+    "they await",
+    "except",
+    "a shout",
+    "one",
+    "it will seize them",
+    "while they",
+    "are disputing"
+   ]
+  },
+  {
+   "ayah": 50,
+   "text": "",
+   "words": [
+    "Then not",
+    "they will be able",
+    "(to) make a will",
+    "and not",
+    "to",
+    "their people",
+    "they (can) return"
+   ]
+  },
+  {
+   "ayah": 51,
+   "text": "",
+   "words": [
+    "And will be blown",
+    "[in]",
+    "the trumpet",
+    "and behold",
+    "They",
+    "from",
+    "the graves",
+    "to",
+    "their Lord",
+    "[they] will hasten"
+   ]
+  },
+  {
+   "ayah": 52,
+   "text": "",
+   "words": [
+    "They [will] say",
+    "O woe to us",
+    "Who",
+    "has raised us",
+    "from",
+    "our sleeping place",
+    "This (is)",
+    "What",
+    "(had) promised",
+    "the Most Gracious",
+    "and told (the) truth",
+    "the Messengers"
+   ]
+  },
+  {
+   "ayah": 53,
+   "text": "",
+   "words": [
+    "Not",
+    "it will be",
+    "but",
+    "a shout",
+    "single",
+    "so behold",
+    "They",
+    "all",
+    "before Us",
+    "(will be) brought"
+   ]
+  },
+  {
+   "ayah": 54,
+   "text": "",
+   "words": [
+    "So this Day",
+    "not",
+    "will be wronged",
+    "a soul",
+    "(in) anything",
+    "and not",
+    "you will be recompensed",
+    "except",
+    "(for) what",
+    "you used (to)",
+    "do"
+   ]
+  },
+  {
+   "ayah": 55,
+   "text": "",
+   "words": [
+    "Indeed",
+    "(the) companions",
+    "(of) Paradise",
+    "this Day",
+    "[in]",
+    "will be occupied",
+    "(in) amusement"
+   ]
+  },
+  {
+   "ayah": 56,
+   "text": "",
+   "words": [
+    "They",
+    "and their spouses",
+    "in",
+    "shades",
+    "on",
+    "[the] couches",
+    "reclining"
+   ]
+  },
+  {
+   "ayah": 57,
+   "text": "",
+   "words": [
+    "For them",
+    "therein",
+    "(are) fruits",
+    "and for them",
+    "(is) whatever",
+    "they call for"
+   ]
+  },
+  {
+   "ayah": 58,
+   "text": "",
+   "words": [
+    "Peace",
+    "A word",
+    "from",
+    "a Lord",
+    "Most Merciful"
+   ]
+  },
+  {
+   "ayah": 59,
+   "text": "",
+   "words": [
+    "But stand apart",
+    "today",
+    "O criminals",
+    "O criminals"
+   ]
+  },
+  {
+   "ayah": 61,
+   "text": "",
+   "words": [
+    "And that",
+    "you worship Me",
+    "This",
+    "(is) a Path",
+    "Straight"
+   ]
+  },
+  {
+   "ayah": 62,
+   "text": "",
+   "words": [
+    "And indeed",
+    "he led astray",
+    "from you",
+    "a multitude",
+    "great",
+    "Then did not",
+    "you",
+    "use reason"
+   ]
+  },
+  {
+   "ayah": 63,
+   "text": "",
+   "words": [
+    "This (is)",
+    "(the) Hell",
+    "which",
+    "you were",
+    "promised"
+   ]
+  },
+  {
+   "ayah": 64,
+   "text": "",
+   "words": [
+    "Burn therein",
+    "today",
+    "because",
+    "you used to",
+    "disbelieve"
+   ]
+  },
+  {
+   "ayah": 65,
+   "text": "",
+   "words": [
+    "This Day",
+    "We will seal",
+    "[on]",
+    "their mouths",
+    "and will speak to Us",
+    "their hands",
+    "and will bear witness",
+    "their feet",
+    "about what",
+    "they used to",
+    "earn"
+   ]
+  },
+  {
+   "ayah": 66,
+   "text": "",
+   "words": [
+    "And if",
+    "We willed",
+    "We (would have) surely obliterated",
+    "[over]",
+    "their eyes",
+    "then they (would) race",
+    "(to find) the path",
+    "then how",
+    "(could) they see"
+   ]
+  },
+  {
+   "ayah": 67,
+   "text": "",
+   "words": [
+    "And if",
+    "We willed",
+    "surely, We (would have) transformed them",
+    "in",
+    "their places",
+    "then not",
+    "they would have been able",
+    "to proceed",
+    "and not",
+    "return"
+   ]
+  },
+  {
+   "ayah": 68,
+   "text": "",
+   "words": [
+    "And (he) whom",
+    "We grant him long life",
+    "We reverse him",
+    "in",
+    "the creation",
+    "Then will not",
+    "they use intellect"
+   ]
+  },
+  {
+   "ayah": 69,
+   "text": "",
+   "words": [
+    "And not",
+    "We taught him",
+    "[the] poetry",
+    "and not",
+    "it is befitting",
+    "for him",
+    "Not",
+    "it",
+    "(is) except",
+    "a Reminder",
+    "and a Quran",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 70,
+   "text": "",
+   "words": [
+    "To warn",
+    "(him) who",
+    "is",
+    "alive",
+    "and may be proved true",
+    "the Word",
+    "against",
+    "the disbelievers"
+   ]
+  },
+  {
+   "ayah": 71,
+   "text": "",
+   "words": [
+    "Do not",
+    "they see",
+    "that We",
+    "[We] created",
+    "for them",
+    "from what",
+    "have made",
+    "Our hands",
+    "cattle",
+    "then they",
+    "[for them]",
+    "(are the) owners"
+   ]
+  },
+  {
+   "ayah": 72,
+   "text": "",
+   "words": [
+    "And We have tamed them",
+    "for them",
+    "so some of them ",
+    "they ride them",
+    "and some of them",
+    "they eat"
+   ]
+  },
+  {
+   "ayah": 73,
+   "text": "",
+   "words": [
+    "And for them",
+    "therein",
+    "(are) benefits",
+    "and drinks",
+    "so (will) not",
+    "they give thanks"
+   ]
+  },
+  {
+   "ayah": 74,
+   "text": "",
+   "words": [
+    "But they have taken",
+    "besides",
+    "besides",
+    "Allah",
+    "gods",
+    "that they may",
+    "be helped"
+   ]
+  },
+  {
+   "ayah": 75,
+   "text": "",
+   "words": [
+    "Not",
+    "they are able",
+    "to help them",
+    "but they ",
+    "for them",
+    "(are) hosts",
+    "(who will) be brought"
+   ]
+  },
+  {
+   "ayah": 76,
+   "text": "",
+   "words": [
+    "So (let) not",
+    "grieve you",
+    "their speech",
+    "Indeed, We",
+    "[We] know",
+    "what",
+    "they conceal",
+    "and what",
+    "they declare"
+   ]
+  },
+  {
+   "ayah": 77,
+   "text": "",
+   "words": [
+    "Does not",
+    "see",
+    "[the] man",
+    "that We",
+    "[We] created him",
+    "from",
+    "a semen-drop",
+    "Then behold",
+    "He",
+    "(is) an opponent",
+    "clear"
+   ]
+  },
+  {
+   "ayah": 78,
+   "text": "",
+   "words": [
+    "And he sets forth",
+    "for Us",
+    "an example",
+    "and forgets",
+    "his (own) creation",
+    "He says",
+    "Who",
+    "will give life",
+    "(to) the bones",
+    "while they",
+    "(are) decomposed"
+   ]
+  },
+  {
+   "ayah": 79,
+   "text": "",
+   "words": [
+    "Say",
+    "He will give them life",
+    "Who",
+    "produced them",
+    "(the) first",
+    "time",
+    "and He",
+    "(is) of every",
+    "creation",
+    "All-Knower"
+   ]
+  },
+  {
+   "ayah": 80,
+   "text": "",
+   "words": [
+    "The One Who",
+    "made",
+    "for you",
+    "from",
+    "the tree",
+    "[the] green ",
+    "fire",
+    "and behold",
+    "You",
+    "from it",
+    "ignite"
+   ]
+  },
+  {
+   "ayah": 81,
+   "text": "",
+   "words": [
+    "Is it not",
+    "(He) Who",
+    "created",
+    "the heavens",
+    "and the earth",
+    "Able",
+    "to",
+    "[that]",
+    "create",
+    "(the) like of them",
+    "Yes, indeed",
+    "and He",
+    "(is) the Supreme Creator",
+    "the All-Knower"
+   ]
+  },
+  {
+   "ayah": 82,
+   "text": "",
+   "words": [
+    "Only",
+    "His Command",
+    "when",
+    "He intends",
+    "a thing",
+    "that",
+    "He says",
+    "to it",
+    "Be",
+    "and it is"
+   ]
+  },
+  {
+   "ayah": 83,
+   "text": "",
+   "words": [
+    "So glory be",
+    "(to) the One who",
+    "in Whose hand",
+    "is (the) dominion",
+    "(of) all",
+    "things",
+    "and to Him",
+    "you will be returned"
+   ]
+  }
+ ]
+}

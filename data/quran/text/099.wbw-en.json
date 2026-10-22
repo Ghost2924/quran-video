@@ -1,0 +1,96 @@
+{
+ "surah": 99,
+ "edition": "wbw-en",
+ "source": {
+  "kind": "quran.com",
+  "location": "https://api.quran.com/api/v4/verses/by_chapter/99?words=true&word_fields=text_qpc_hafs&per_page=300",
+  "fetchedAt": "2026-10-20T17:48:06.975Z",
+  "note": "glosses: used to cut the translation, never shown"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "",
+   "words": [
+    "When",
+    "is shaken",
+    "the earth",
+    "(with) its earthquake"
+   ]
+  },
+  {
+   "ayah": 2,
+   "text": "",
+   "words": [
+    "And brings forth",
+    "the earth",
+    "its burdens"
+   ]
+  },
+  {
+   "ayah": 3,
+   "text": "",
+   "words": [
+    "And says",
+    "man",
+    "What",
+    "(is) with it"
+   ]
+  },
+  {
+   "ayah": 4,
+   "text": "",
+   "words": [
+    "That Day",
+    "it will report",
+    "its news"
+   ]
+  },
+  {
+   "ayah": 5,
+   "text": "",
+   "words": [
+    "Because",
+    "your Lord",
+    "inspired",
+    "[to] it"
+   ]
+  },
+  {
+   "ayah": 6,
+   "text": "",
+   "words": [
+    "That Day",
+    "will proceed",
+    "the mankind",
+    "(in) scattered groups",
+    "to be shown",
+    "their deeds"
+   ]
+  },
+  {
+   "ayah": 7,
+   "text": "",
+   "words": [
+    "So whoever",
+    "does",
+    "(equal to the) weight",
+    "(of) an atom",
+    "good",
+    "will see it"
+   ]
+  },
+  {
+   "ayah": 8,
+   "text": "",
+   "words": [
+    "And whoever",
+    "does",
+    "(equal to the) weight",
+    "(of) an atom",
+    "evil",
+    "will see it"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.quranvideo.app</string>
+  <key>WorkingDirectory</key><string>/Users/mohammed/Downloads/quran-video</string>
+  <key>ProgramArguments</key>
+  <array><string>/opt/homebrew/bin/npm</string><string>run</string><string>app</string></array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PORT</key><string>3100</string>
+    <key>PATH</key><string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/Users/mohammed/Library/Logs/quran-video-app.log</string>
+  <key>StandardErrorPath</key><string>/Users/mohammed/Library/Logs/quran-video-app.log</string>
+</dict>
+</plist>

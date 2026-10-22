@@ -1,0 +1,17 @@
+node_modules/
+work/
+output/
+cache/
+.env
+input/*.mp3
+input/*.wav
+input/footage/
+jobs/
+app-data/
+public/job/
+footage-library/*
+!footage-library/README.txt
+.venv/
+.DS_Store
+__pycache__/
+*.pyc

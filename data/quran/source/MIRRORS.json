@@ -1,0 +1,10 @@
+{
+  "quran-uthmani.xml": {
+    "mirror": true,
+    "note": "Verbatim Tanzil Uthmani 1.0.2 XML (copyright block intact, MD5 6aae945d556a1b28cfe682c0ea5ab518) taken from the pyquran 1.0.1 PyPI package because tanzil.net was unreachable from the build sandbox."
+  },
+  "en.sahih.txt": {
+    "mirror": true,
+    "note": "Saheeh International via fawazahmed0/quran-api (eng-ummmuhammad, sourced from tanzil.net), converted to Tanzil sura|aya|text lines. NOT verified byte-for-byte against tanzil.net / alquran.cloud (this mirror has no trailing periods). Re-fetch from alquran.cloud before delivery."
+  }
+}

@@ -1,0 +1,156 @@
+{
+ "surah": 91,
+ "edition": "wbw-en",
+ "source": {
+  "kind": "quran.com",
+  "location": "https://api.quran.com/api/v4/verses/by_chapter/91?words=true&word_fields=text_qpc_hafs&per_page=300",
+  "fetchedAt": "2026-10-20T06:39:38.624Z",
+  "note": "glosses: used to cut the translation, never shown"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "",
+   "words": [
+    "By the sun",
+    "and its brightness"
+   ]
+  },
+  {
+   "ayah": 2,
+   "text": "",
+   "words": [
+    "And the moon",
+    "when",
+    "it follows it"
+   ]
+  },
+  {
+   "ayah": 3,
+   "text": "",
+   "words": [
+    "And the day",
+    "when",
+    "it displays it"
+   ]
+  },
+  {
+   "ayah": 4,
+   "text": "",
+   "words": [
+    "And the night",
+    "when",
+    "it covers it"
+   ]
+  },
+  {
+   "ayah": 5,
+   "text": "",
+   "words": [
+    "And the heaven",
+    "and (He) Who",
+    "constructed it"
+   ]
+  },
+  {
+   "ayah": 6,
+   "text": "",
+   "words": [
+    "And the earth",
+    "and by (He) Who",
+    "spread it"
+   ]
+  },
+  {
+   "ayah": 7,
+   "text": "",
+   "words": [
+    "And (the) soul",
+    "and (He) Who",
+    "proportioned it"
+   ]
+  },
+  {
+   "ayah": 8,
+   "text": "",
+   "words": [
+    "And He inspired it",
+    "(to distinguish) its wickedness",
+    "and its righteousness"
+   ]
+  },
+  {
+   "ayah": 9,
+   "text": "",
+   "words": [
+    "Indeed",
+    "he succeeds",
+    "who",
+    "purifies it"
+   ]
+  },
+  {
+   "ayah": 10,
+   "text": "",
+   "words": [
+    "And indeed",
+    "he fails",
+    "who",
+    "buries it"
+   ]
+  },
+  {
+   "ayah": 11,
+   "text": "",
+   "words": [
+    "Denied",
+    "Thamud",
+    "by their transgression"
+   ]
+  },
+  {
+   "ayah": 12,
+   "text": "",
+   "words": [
+    "When",
+    "(was) sent forth",
+    "(the) most wicked of them"
+   ]
+  },
+  {
+   "ayah": 13,
+   "text": "",
+   "words": [
+    "But said",
+    "to them",
+    "(the) Messenger",
+    "(of) Allah",
+    "(It is the) she-camel",
+    "(of) Allah",
+    "and her drink"
+   ]
+  },
+  {
+   "ayah": 14,
+   "text": "",
+   "words": [
+    "But they denied him",
+    "and they hamstrung her",
+    "So destroyed",
+    "them",
+    "their Lord",
+    "for their sin",
+    "and leveled them"
+   ]
+  },
+  {
+   "ayah": 15,
+   "text": "",
+   "words": [
+    "And not",
+    "He fears",
+    "its consequences"
+   ]
+  }
+ ]
+}

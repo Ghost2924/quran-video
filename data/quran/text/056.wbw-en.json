@@ -1,0 +1,957 @@
+{
+ "surah": 56,
+ "edition": "wbw-en",
+ "source": {
+  "kind": "quran.com",
+  "location": "https://api.quran.com/api/v4/verses/by_chapter/56?words=true&word_fields=text_qpc_hafs&per_page=300",
+  "fetchedAt": "2026-10-21T05:20:17.837Z",
+  "note": "glosses: used to cut the translation, never shown"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "",
+   "words": [
+    "When",
+    "occurs",
+    "the Event"
+   ]
+  },
+  {
+   "ayah": 2,
+   "text": "",
+   "words": [
+    "Not",
+    "at its occurrence",
+    "a denial"
+   ]
+  },
+  {
+   "ayah": 3,
+   "text": "",
+   "words": [
+    "Bringing down",
+    "raising up"
+   ]
+  },
+  {
+   "ayah": 4,
+   "text": "",
+   "words": [
+    "When",
+    "will be shaken",
+    "the earth",
+    "(with) a shaking"
+   ]
+  },
+  {
+   "ayah": 5,
+   "text": "",
+   "words": [
+    "And will be crumbled",
+    "the mountains",
+    "(with awful) crumbling"
+   ]
+  },
+  {
+   "ayah": 6,
+   "text": "",
+   "words": [
+    "So they become",
+    "dust particles",
+    "dispersing"
+   ]
+  },
+  {
+   "ayah": 7,
+   "text": "",
+   "words": [
+    "And you will become",
+    "kinds",
+    "three"
+   ]
+  },
+  {
+   "ayah": 8,
+   "text": "",
+   "words": [
+    "Then (the) companions",
+    "(of) the right",
+    "what",
+    "(are the) companions",
+    "(of) the right"
+   ]
+  },
+  {
+   "ayah": 9,
+   "text": "",
+   "words": [
+    "And (the) companions",
+    "(of) the left",
+    "what",
+    "(are the) companions",
+    "(of) the left"
+   ]
+  },
+  {
+   "ayah": 10,
+   "text": "",
+   "words": [
+    "And the foremost",
+    "(are) the foremost"
+   ]
+  },
+  {
+   "ayah": 11,
+   "text": "",
+   "words": [
+    "Those",
+    "(are) the nearest ones"
+   ]
+  },
+  {
+   "ayah": 12,
+   "text": "",
+   "words": [
+    "In",
+    "Gardens",
+    "(of) Pleasure"
+   ]
+  },
+  {
+   "ayah": 13,
+   "text": "",
+   "words": [
+    "A company",
+    "of",
+    "the former (people)"
+   ]
+  },
+  {
+   "ayah": 14,
+   "text": "",
+   "words": [
+    "And a few",
+    "of",
+    "the later (people)"
+   ]
+  },
+  {
+   "ayah": 15,
+   "text": "",
+   "words": [
+    "On",
+    "thrones",
+    "decorated"
+   ]
+  },
+  {
+   "ayah": 16,
+   "text": "",
+   "words": [
+    "Reclining",
+    "on them",
+    "facing each other"
+   ]
+  },
+  {
+   "ayah": 17,
+   "text": "",
+   "words": [
+    "Will circulate",
+    "among them",
+    "boys",
+    "immortal"
+   ]
+  },
+  {
+   "ayah": 18,
+   "text": "",
+   "words": [
+    "With vessels",
+    "and jugs",
+    "and a cup",
+    "from",
+    "a flowing stream"
+   ]
+  },
+  {
+   "ayah": 19,
+   "text": "",
+   "words": [
+    "Not",
+    "they will get headache",
+    "therefrom",
+    "and not",
+    "they will get intoxicated"
+   ]
+  },
+  {
+   "ayah": 20,
+   "text": "",
+   "words": [
+    "And fruits",
+    "of what",
+    "they select"
+   ]
+  },
+  {
+   "ayah": 21,
+   "text": "",
+   "words": [
+    "And (the) flesh",
+    "(of) fowls",
+    "of what",
+    "they desire"
+   ]
+  },
+  {
+   "ayah": 22,
+   "text": "",
+   "words": [
+    "And fair ones",
+    "(with) large eyes"
+   ]
+  },
+  {
+   "ayah": 23,
+   "text": "",
+   "words": [
+    "Like",
+    "pearls",
+    "well-protected"
+   ]
+  },
+  {
+   "ayah": 24,
+   "text": "",
+   "words": [
+    "A reward",
+    "for what",
+    "they used (to)",
+    "do"
+   ]
+  },
+  {
+   "ayah": 25,
+   "text": "",
+   "words": [
+    "Not",
+    "they will hear",
+    "therein",
+    "vain talk",
+    "and not",
+    "sinful (speech)"
+   ]
+  },
+  {
+   "ayah": 26,
+   "text": "",
+   "words": [
+    "Except",
+    "a saying",
+    "Peace",
+    "Peace"
+   ]
+  },
+  {
+   "ayah": 27,
+   "text": "",
+   "words": [
+    "And (the) companions",
+    "(of) the right",
+    "what",
+    "(are the) companions",
+    "(of) the right"
+   ]
+  },
+  {
+   "ayah": 28,
+   "text": "",
+   "words": [
+    "Among",
+    "lote trees",
+    "thornless"
+   ]
+  },
+  {
+   "ayah": 29,
+   "text": "",
+   "words": [
+    "And banana trees",
+    "layered"
+   ]
+  },
+  {
+   "ayah": 30,
+   "text": "",
+   "words": [
+    "And shade",
+    "extended"
+   ]
+  },
+  {
+   "ayah": 31,
+   "text": "",
+   "words": [
+    "And water",
+    "poured forth"
+   ]
+  },
+  {
+   "ayah": 32,
+   "text": "",
+   "words": [
+    "And fruit",
+    "abundant"
+   ]
+  },
+  {
+   "ayah": 33,
+   "text": "",
+   "words": [
+    "Not",
+    "limited",
+    "and not",
+    "forbidden"
+   ]
+  },
+  {
+   "ayah": 34,
+   "text": "",
+   "words": [
+    "And (on) couches",
+    "raised"
+   ]
+  },
+  {
+   "ayah": 35,
+   "text": "",
+   "words": [
+    "Indeed, We",
+    "[We] have produced them",
+    "(into) a creation"
+   ]
+  },
+  {
+   "ayah": 36,
+   "text": "",
+   "words": [
+    "And We have made them",
+    "virgins"
+   ]
+  },
+  {
+   "ayah": 37,
+   "text": "",
+   "words": [
+    "Devoted",
+    "equals in age"
+   ]
+  },
+  {
+   "ayah": 38,
+   "text": "",
+   "words": [
+    "For (the) companions",
+    "(of) the right"
+   ]
+  },
+  {
+   "ayah": 39,
+   "text": "",
+   "words": [
+    "A company",
+    "of",
+    "the former people"
+   ]
+  },
+  {
+   "ayah": 40,
+   "text": "",
+   "words": [
+    "And a company",
+    "of",
+    "the later people"
+   ]
+  },
+  {
+   "ayah": 41,
+   "text": "",
+   "words": [
+    "And (the) companions",
+    "(of) the left",
+    "what",
+    "(are the) companions",
+    "(of) the left"
+   ]
+  },
+  {
+   "ayah": 42,
+   "text": "",
+   "words": [
+    "In",
+    "scorching fire",
+    "and scalding water"
+   ]
+  },
+  {
+   "ayah": 43,
+   "text": "",
+   "words": [
+    "And a shade",
+    "of",
+    "black smoke"
+   ]
+  },
+  {
+   "ayah": 44,
+   "text": "",
+   "words": [
+    "Not",
+    "cool",
+    "and not",
+    "pleasant"
+   ]
+  },
+  {
+   "ayah": 45,
+   "text": "",
+   "words": [
+    "Indeed, they",
+    "were",
+    "before",
+    "that",
+    "indulging in affluence"
+   ]
+  },
+  {
+   "ayah": 46,
+   "text": "",
+   "words": [
+    "And were",
+    "persisting",
+    "in",
+    "the sin",
+    "the great"
+   ]
+  },
+  {
+   "ayah": 47,
+   "text": "",
+   "words": [
+    "And they used (to)",
+    "say",
+    "When",
+    "we die",
+    "and become",
+    "dust",
+    "and bones",
+    "will we",
+    "surely be resurrected"
+   ]
+  },
+  {
+   "ayah": 48,
+   "text": "",
+   "words": [
+    "And also our fathers",
+    "former"
+   ]
+  },
+  {
+   "ayah": 49,
+   "text": "",
+   "words": [
+    "Say",
+    "Indeed",
+    "the former",
+    "and the later people"
+   ]
+  },
+  {
+   "ayah": 50,
+   "text": "",
+   "words": [
+    "Surely, will be gathered",
+    "for",
+    "(the) appointment",
+    "(of) a Day",
+    "well-known"
+   ]
+  },
+  {
+   "ayah": 51,
+   "text": "",
+   "words": [
+    "Then",
+    "indeed you",
+    "O those astray",
+    "O those astray",
+    "the deniers"
+   ]
+  },
+  {
+   "ayah": 52,
+   "text": "",
+   "words": [
+    "Will surely eat",
+    "from",
+    "(the) tree",
+    "of",
+    "Zaqqum"
+   ]
+  },
+  {
+   "ayah": 53,
+   "text": "",
+   "words": [
+    "Then will fill",
+    "with it",
+    "the bellies"
+   ]
+  },
+  {
+   "ayah": 54,
+   "text": "",
+   "words": [
+    "And drink",
+    "over it",
+    "[from]",
+    "the scalding water"
+   ]
+  },
+  {
+   "ayah": 55,
+   "text": "",
+   "words": [
+    "And will drink",
+    "(as) drinking",
+    "(of) the thirsty camels"
+   ]
+  },
+  {
+   "ayah": 56,
+   "text": "",
+   "words": [
+    "This",
+    "(is) their hospitality",
+    "(on the) Day",
+    "(of) Judgment"
+   ]
+  },
+  {
+   "ayah": 57,
+   "text": "",
+   "words": [
+    "We",
+    "[We] created you",
+    "so why (do) not",
+    "you admit the truth"
+   ]
+  },
+  {
+   "ayah": 58,
+   "text": "",
+   "words": [
+    "Do you see",
+    "what",
+    "you emit"
+   ]
+  },
+  {
+   "ayah": 59,
+   "text": "",
+   "words": [
+    "Is it you",
+    "who create it",
+    "or",
+    "(are) We",
+    "the Creators"
+   ]
+  },
+  {
+   "ayah": 60,
+   "text": "",
+   "words": [
+    "We",
+    "[We] have decreed",
+    "among you",
+    "the death",
+    "and not",
+    "We",
+    "(are) outrun"
+   ]
+  },
+  {
+   "ayah": 61,
+   "text": "",
+   "words": [
+    "In",
+    "that",
+    "We (will) change",
+    "your likeness[es]",
+    "and produce you",
+    "in",
+    "what",
+    "not",
+    "you know"
+   ]
+  },
+  {
+   "ayah": 62,
+   "text": "",
+   "words": [
+    "And certainly",
+    "you know",
+    "the creation",
+    "the first",
+    "so why not",
+    "you take heed"
+   ]
+  },
+  {
+   "ayah": 63,
+   "text": "",
+   "words": [
+    "And do you see",
+    "what",
+    "you sow"
+   ]
+  },
+  {
+   "ayah": 64,
+   "text": "",
+   "words": [
+    "Is it you (who)",
+    "cause it to grow",
+    "or",
+    "(are) We",
+    "the Ones Who grow"
+   ]
+  },
+  {
+   "ayah": 65,
+   "text": "",
+   "words": [
+    "If",
+    "We willed",
+    "We (would) surely, make it",
+    "debris",
+    "then you would remain",
+    "wondering"
+   ]
+  },
+  {
+   "ayah": 66,
+   "text": "",
+   "words": [
+    "Indeed, we",
+    "surely are laden with debt"
+   ]
+  },
+  {
+   "ayah": 67,
+   "text": "",
+   "words": [
+    "Nay",
+    "we",
+    "(are) deprived"
+   ]
+  },
+  {
+   "ayah": 68,
+   "text": "",
+   "words": [
+    "Do you see",
+    "the water",
+    "which",
+    "you drink"
+   ]
+  },
+  {
+   "ayah": 69,
+   "text": "",
+   "words": [
+    "Is it you",
+    "who send it down",
+    "from",
+    "the rain clouds",
+    "or",
+    "We",
+    "(are) the Ones to send"
+   ]
+  },
+  {
+   "ayah": 70,
+   "text": "",
+   "words": [
+    "If",
+    "We willed",
+    "We (could) make it",
+    "salty",
+    "then why are you not grateful",
+    "then why are you not grateful"
+   ]
+  },
+  {
+   "ayah": 71,
+   "text": "",
+   "words": [
+    "Do you see",
+    "the Fire",
+    "which",
+    "you ignite"
+   ]
+  },
+  {
+   "ayah": 72,
+   "text": "",
+   "words": [
+    "Is it you",
+    "who produced",
+    "its tree",
+    "or",
+    "We",
+    "(are) the Producers"
+   ]
+  },
+  {
+   "ayah": 73,
+   "text": "",
+   "words": [
+    "We",
+    "have made it",
+    "a reminder",
+    "and a provision",
+    "for the wayfarers in the desert"
+   ]
+  },
+  {
+   "ayah": 74,
+   "text": "",
+   "words": [
+    "So glorify",
+    "(the) name",
+    "(of) your Lord",
+    "the Most Great"
+   ]
+  },
+  {
+   "ayah": 76,
+   "text": "",
+   "words": [
+    "And indeed, it",
+    "(is) surely an oath",
+    "if",
+    "you know ",
+    "great"
+   ]
+  },
+  {
+   "ayah": 77,
+   "text": "",
+   "words": [
+    "Indeed, it",
+    "(is) surely, a Quran",
+    "noble"
+   ]
+  },
+  {
+   "ayah": 78,
+   "text": "",
+   "words": [
+    "In",
+    "a Book",
+    "well-guarded"
+   ]
+  },
+  {
+   "ayah": 79,
+   "text": "",
+   "words": [
+    "None",
+    "touch it",
+    "except",
+    "the purified"
+   ]
+  },
+  {
+   "ayah": 80,
+   "text": "",
+   "words": [
+    "A Revelation",
+    "from",
+    "(the) Lord",
+    "(of) the worlds"
+   ]
+  },
+  {
+   "ayah": 81,
+   "text": "",
+   "words": [
+    "Then is it to this",
+    "statement",
+    "that you",
+    "(are) indifferent"
+   ]
+  },
+  {
+   "ayah": 82,
+   "text": "",
+   "words": [
+    "And you make",
+    "your provision",
+    "that you",
+    "deny"
+   ]
+  },
+  {
+   "ayah": 83,
+   "text": "",
+   "words": [
+    "Then why not",
+    "when",
+    "it reaches",
+    "the throat"
+   ]
+  },
+  {
+   "ayah": 84,
+   "text": "",
+   "words": [
+    "And you",
+    "(at) that time",
+    "look on"
+   ]
+  },
+  {
+   "ayah": 85,
+   "text": "",
+   "words": [
+    "And We",
+    "(are) nearer",
+    "to him",
+    "than you",
+    "but",
+    "you (do) not see",
+    "you (do) not see"
+   ]
+  },
+  {
+   "ayah": 86,
+   "text": "",
+   "words": [
+    "Then why not",
+    "if",
+    "you are",
+    "not",
+    "to be recompensed"
+   ]
+  },
+  {
+   "ayah": 87,
+   "text": "",
+   "words": [
+    "Bring it back",
+    "if",
+    "you are",
+    "truthful"
+   ]
+  },
+  {
+   "ayah": 88,
+   "text": "",
+   "words": [
+    "Then",
+    "if",
+    "he was",
+    "of",
+    "those brought near"
+   ]
+  },
+  {
+   "ayah": 89,
+   "text": "",
+   "words": [
+    "Then rest",
+    "and bounty",
+    "and a Garden",
+    "(of) Pleasure"
+   ]
+  },
+  {
+   "ayah": 90,
+   "text": "",
+   "words": [
+    "And",
+    "if",
+    "he was",
+    "of",
+    "(the) companions",
+    "(of) the right"
+   ]
+  },
+  {
+   "ayah": 91,
+   "text": "",
+   "words": [
+    "Then, peace",
+    "for you",
+    "[from]",
+    "(the) companions",
+    "(of) the right"
+   ]
+  },
+  {
+   "ayah": 92,
+   "text": "",
+   "words": [
+    "But",
+    "if",
+    "he was",
+    "of",
+    "the deniers",
+    "the astray"
+   ]
+  },
+  {
+   "ayah": 93,
+   "text": "",
+   "words": [
+    "Then, hospitality",
+    "of",
+    "(the) scalding water"
+   ]
+  },
+  {
+   "ayah": 94,
+   "text": "",
+   "words": [
+    "And burning",
+    "(in) Hellfire"
+   ]
+  },
+  {
+   "ayah": 95,
+   "text": "",
+   "words": [
+    "Indeed",
+    "this",
+    "surely, it",
+    "(is the) truth",
+    "certain"
+   ]
+  },
+  {
+   "ayah": 96,
+   "text": "",
+   "words": [
+    "So glorify",
+    "(the) name",
+    "(of) your Lord",
+    "the Most Great"
+   ]
+  }
+ ]
+}

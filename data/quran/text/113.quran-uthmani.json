@@ -1,0 +1,32 @@
+{
+ "surah": 113,
+ "edition": "quran-uthmani",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+  "fetchedAt": "2026-10-20T05:47:51.462Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+  },
+  {
+   "ayah": 2,
+   "text": "مِن شَرِّ مَا خَلَقَ"
+  },
+  {
+   "ayah": 3,
+   "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+  },
+  {
+   "ayah": 4,
+   "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ"
+  },
+  {
+   "ayah": 5,
+   "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+  }
+ ],
+ "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+}

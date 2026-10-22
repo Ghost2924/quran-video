@@ -1,0 +1,83 @@
+{
+ "surah": 1,
+ "edition": "wbw-en",
+ "source": {
+  "kind": "quran.com",
+  "location": "https://api.quran.com/api/v4/verses/by_chapter/1?words=true&word_fields=text_qpc_hafs&per_page=300",
+  "fetchedAt": "2026-10-20T06:39:37.584Z",
+  "note": "glosses: used to cut the translation, never shown"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "",
+   "words": [
+    "In (the) name",
+    "(of) Allah",
+    "the Most Gracious",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 2,
+   "text": "",
+   "words": [
+    "All praises and thanks",
+    "(be) to Allah",
+    "the Lord",
+    "of the universe"
+   ]
+  },
+  {
+   "ayah": 3,
+   "text": "",
+   "words": [
+    "The Most Gracious",
+    "the Most Merciful"
+   ]
+  },
+  {
+   "ayah": 4,
+   "text": "",
+   "words": [
+    "(The) Master",
+    "(of the) Day",
+    "(of the) Judgment"
+   ]
+  },
+  {
+   "ayah": 5,
+   "text": "",
+   "words": [
+    "You Alone",
+    "we worship",
+    "and You Alone",
+    "we ask for help"
+   ]
+  },
+  {
+   "ayah": 6,
+   "text": "",
+   "words": [
+    "Guide us",
+    "(to) the path",
+    "the straight"
+   ]
+  },
+  {
+   "ayah": 7,
+   "text": "",
+   "words": [
+    "(The) path",
+    "(of) those",
+    "You have bestowed (Your) Favors",
+    "on them",
+    "not (of)",
+    "those who earned (Your) wrath",
+    "on themselves",
+    "and not",
+    "(of) those who go astray"
+   ]
+  }
+ ]
+}

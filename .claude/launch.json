@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "app-test",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["tsx", "app/server.ts"],
+      "env": { "PORT": "3001" },
+      "port": 3001
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Voice sync + passage detection. Installed into .venv by: npm run setup:python
+# (transformers, used for detection, comes with ctc-forced-aligner.)
+torch
+torchaudio
+silero-vad
+ctc-forced-aligner @ git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git

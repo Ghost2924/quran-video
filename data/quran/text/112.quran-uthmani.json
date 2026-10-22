@@ -1,0 +1,28 @@
+{
+ "surah": 112,
+ "edition": "quran-uthmani",
+ "source": {
+  "kind": "alquran.cloud",
+  "location": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+  "fetchedAt": "2026-10-20T05:47:51.462Z"
+ },
+ "ayahs": [
+  {
+   "ayah": 1,
+   "text": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+  },
+  {
+   "ayah": 2,
+   "text": "ٱللَّهُ ٱلصَّمَدُ"
+  },
+  {
+   "ayah": 3,
+   "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+  },
+  {
+   "ayah": 4,
+   "text": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"
+  }
+ ],
+ "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+}
